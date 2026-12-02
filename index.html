@@ -37,6 +37,15 @@
   .foot { margin-top:22px; color:var(--dim); font-size:13px; }
   .err { color:var(--bad); margin-top:16px; }
   a { color:#7aa7ff; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .chip { padding:7px 12px; border-radius:999px; border:1px solid var(--line); color:var(--dim);
+          font-size:13px; cursor:pointer; user-select:none; }
+  .chip:hover { border-color:#4a5568; color:var(--txt); }
+  .logo { width:28px; height:28px; border-radius:50%; }
+  details { margin-top:20px; color:var(--dim); font-size:14px; }
+  summary { cursor:pointer; color:var(--txt); font-size:14px; }
+  details ul { margin:10px 0 0; padding-left:18px; }
+  details li { margin:5px 0; }
 </style>
 </head>
 <body>
@@ -47,7 +56,23 @@
     <input id="mint" placeholder="Token address, e.g. DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" spellcheck="false">
     <button id="go">Check</button>
   </div>
+  <div class="chips" id="chips">
+    <span class="chip" data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</span>
+    <span class="chip" data-mint="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP</span>
+    <span class="chip" data-mint="EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm">WIF</span>
+    <span class="chip" data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</span>
+  </div>
   <div id="out"></div>
+  <details>
+    <summary>How it decides</summary>
+    <ul>
+      <li><b>Liquidity</b> under $20K is a red flag, under $100K a warning — a normal sell would move the price.</li>
+      <li><b>Market cap</b> under $1M is easy to move; under $10M is thin.</li>
+      <li><b>Mint authority</b> still live means the creator can print more and dilute you. Stablecoins are exempt: they need it to grow.</li>
+      <li><b>Freeze authority</b> still live means your wallet can be frozen, so you may not be able to sell.</li>
+      <li><b>Price</b> down 25% in a day, or 50% in a week, gets called out.</li>
+    </ul>
+  </details>
   <p class="foot">Data: Coingecko, GeckoTerminal and Solana mainnet. Not financial advice.</p>
 </div>
 <script>
@@ -162,6 +187,7 @@ function render(d, p, m) {
 
   out.innerHTML = `<div class="card">
     <div class="verdict"><span class="badge b-${level}">${label}</span>
+      ${d.image && d.image.small ? '<img class="logo" src="' + d.image.small + '" alt="">' : ''}
       <span class="name">${d.name || 'Unknown token'}${d.symbol ? ' · ' + d.symbol.toUpperCase() : ''}</span></div>
     <p class="say">${say}</p>
     ${rows}${notes}
@@ -188,6 +214,13 @@ async function check() {
     btn.textContent = 'Check';
   }
 }
+
+document.getElementById('chips').addEventListener('click', e => {
+  const c = e.target.closest('.chip');
+  if (!c) return;
+  inp.value = c.dataset.mint;
+  check();
+});
 
 btn.addEventListener('click', check);
 inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
