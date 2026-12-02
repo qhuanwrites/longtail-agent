@@ -1,0 +1,2 @@
+# No third-party dependencies: the agent is standard library only.
+# Python 3.10+ is required (uses only stdlib: urllib, json, argparse, ctypes).
