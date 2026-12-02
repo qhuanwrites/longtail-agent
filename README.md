@@ -18,6 +18,18 @@ $ python agent.py BONK
 | Top-10 share of supply | 40.6% |
 ```
 
+## Try it in the browser
+
+**[Token Check](https://qhuanwrites.github.io/longtail-agent/)** — the same idea as a
+one-page web app. Paste a Solana token address, get a plain answer before you swap:
+liquidity, market cap, 24h volume, and whether the creator can still mint or freeze
+your tokens. No wallet, no sign-up.
+
+![Token Check](tokencheck.png)
+
+It runs entirely in the browser: Coingecko for price and size, GeckoTerminal for
+pool liquidity, and a Solana mainnet read for the mint and freeze authorities.
+
 ## Why this exists
 
 An LLM asked "is this token safe?" will happily invent a liquidity number. For
