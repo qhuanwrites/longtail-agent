@@ -78,15 +78,65 @@ def main(argv=None):
 
     rows.sort(key=lambda r: (RISK_ORDER.get(r["level"], 9), -(r["mcap"] or 0)))
     stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
+    prev = None
+    try:
+        with open(args.json_out, encoding="utf-8") as f:
+            prev = json.load(f)
+    except Exception:
+        prev = None
+    diff = diff_rows(prev, rows)
     with open(args.json_out, "w", encoding="utf-8") as f:
         json.dump({"generated_at": stamp, "rows": rows}, f, ensure_ascii=False, indent=1)
     with open(args.out, "w", encoding="utf-8") as f:
-        f.write(render(rows, stamp))
+        f.write(render(rows, stamp, diff))
     print("wrote", args.out, len(rows), "rows")
     return 0
 
 
-def render(rows, stamp):
+def diff_rows(prev, rows):
+    """Compare this run with the previously published scan."""
+    if not prev or not prev.get("rows"):
+        return None
+    old = {r["symbol"]: r["level"] for r in prev["rows"]}
+    new = {r["symbol"]: r["level"] for r in rows}
+    order = {"HIGH": 0, "MEDIUM": 1, "LOW": 2, "NONE": 3}
+    moved = [{"symbol": s, "from": old[s], "to": new[s]}
+             for s in new if s in old and old[s] != new[s]]
+    moved.sort(key=lambda c: (order.get(c["to"], 9), c["symbol"]))
+    return {
+        "prev_at": prev.get("generated_at"),
+        "moved": moved,
+        "added": sorted(s for s in new if s not in old),
+        "dropped": sorted(s for s in old if s not in new),
+    }
+
+
+def render_changes(diff):
+    if diff is None:
+        return ""
+    cls = {"HIGH": "hi", "MEDIUM": "md", "LOW": "lo", "NONE": "ok"}
+    bits = []
+    if diff["moved"]:
+        items = "".join(
+            f'<li><b>{html.escape(c["symbol"])}</b> '
+            f'<span class="pill {cls.get(c["from"], "lo")}">{c["from"]}</span>'
+            f' <span class="arw">→</span> '
+            f'<span class="pill {cls.get(c["to"], "lo")}">{c["to"]}</span></li>'
+            for c in diff["moved"][:12])
+        bits.append(f'<ul class="chg">{items}</ul>')
+    else:
+        bits.append('<p class="none">No risk level changed since the last scan.</p>')
+    if diff["added"]:
+        bits.append('<p class="none">New in the list: '
+                    + ", ".join(html.escape(s) for s in diff["added"][:12]) + '</p>')
+    if diff["dropped"]:
+        bits.append('<p class="none">Dropped out: '
+                    + ", ".join(html.escape(s) for s in diff["dropped"][:12]) + '</p>')
+    return (f'<div class="box"><h2>Since the last scan '
+            f'({html.escape(diff["prev_at"] or "—")})</h2>' + "".join(bits) + '</div>')
+
+
+def render(rows, stamp, diff=None):
     def money(v):
         if v is None:
             return "—"
@@ -115,6 +165,7 @@ def render(rows, stamp):
             f'<td><span class="pill {cls}">{r["level"]}</span></td>'
             f'<td class="why">{why}</td></tr>')
 
+    cnt = {k: sum(1 for r in rows if r["level"] == k) for k in ("HIGH", "MEDIUM", "LOW", "NONE")}
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -135,11 +186,19 @@ def render(rows, stamp):
  .hi{{background:#4a1d24;color:#ff8f9c}} .md{{background:#4a3a1d;color:#ffc46b}}
  .lo{{background:#1d3a4a;color:#7cc4ff}} .ok{{background:#1d4a2c;color:#6ee7a0}}
  .why{{color:#9fb0c8;font-size:13px}}
+ .box{{background:#101b2e;border:1px solid #22304a;border-radius:12px;padding:14px 18px;margin:0 0 22px}}
+ .box h2{{font-size:15px;margin:0 0 8px;color:#cfe0f5;font-weight:600}}
+ .chg{{margin:0;padding-left:18px}} .chg li{{margin:3px 0}}
+ .arw{{color:#5b6b85}} .none{{margin:0;color:#8fa3bf;font-size:13px}}
+ .sum{{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px;font-size:13px;color:#8fa3bf}}
+ .sum span b{{color:#e8eef6}}
  .foot{{margin-top:26px;color:#64748b;font-size:13px}}
 </style></head><body><div class="wrap">
 <h1>Solana long tail risk scan</h1>
 <p class="sub">{len(rows)} tokens from the Coingecko Solana universe, checked on-chain for mint authority,
 freeze authority and holder concentration. Generated {stamp}. Click a ticker to open the full check.</p>
+<div class="sum"><span><b>{cnt['HIGH']}</b> HIGH</span><span><b>{cnt['MEDIUM']}</b> MEDIUM</span><span><b>{cnt['LOW']}</b> LOW</span><span>of <b>{len(rows)}</b> checked</span></div>
+{render_changes(diff)}
 <table><thead><tr><th></th><th>Token</th><th class="num">Price</th><th class="num">Market cap</th>
 <th class="num">24h</th><th>Risk</th><th>Why</th></tr></thead><tbody>
 {''.join(trs)}
