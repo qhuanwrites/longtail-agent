@@ -74,14 +74,14 @@ class TestMintAndFreeze(unittest.TestCase):
 
 
 class TestConcentration(unittest.TestCase):
-    def test_top10_over_half_is_high(self):
-        holders = [{"pct": 6.0} for _ in range(10)]
+    def test_top10_over_80pct_is_high(self):
+        holders = [{"pct": 8.5} for _ in range(10)]
         flags = agent.score(base(holders=holders))
         self.assertIn("Top 10 accounts hold most of the supply", titles(flags))
         self.assertIn("HIGH", levels(flags))
 
-    def test_top10_between_quarter_and_half_is_medium(self):
-        holders = [{"pct": 3.0} for _ in range(10)]
+    def test_top10_between_half_and_80_is_medium(self):
+        holders = [{"pct": 5.5} for _ in range(10)]
         flags = agent.score(base(holders=holders))
         self.assertIn("Concentrated holder base", titles(flags))
         self.assertNotIn("HIGH", levels(flags))
