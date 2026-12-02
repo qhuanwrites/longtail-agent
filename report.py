@@ -134,15 +134,28 @@ def render(prof):
     a("")
     holders = prof.get("holders") or []
     if holders:
+        pool_share = prof.get("top10_pool_share") or 0.0
+        locked_share = prof.get("top10_locked_share") or 0.0
+        effective = prof.get("top10_effective")
+        if effective is None:
+            effective = prof.get("top10_share") or 0.0
+        bits = []
+        if pool_share:
+            bits.append(f"{pool_share:.1f} pts sit in DEX pools")
+        if locked_share:
+            bits.append(f"{locked_share:.1f} pts are staked or locked")
+        tail = (f" — {', '.join(bits)}, so freely sellable holder share is "
+                f"**{effective:.1f}%**." if bits else ".")
         a(f"Top {min(len(holders), 10)} holders, largest first. "
-          f"Top-10 share of supply: **{(prof.get('top10_share') or 0):.1f}%**.")
+          f"Top-10 share of supply: **{(prof.get('top10_share') or 0):.1f}%**" + tail)
         a("")
-        a("| # | Address | Share | Amount |")
-        a("| --- | --- | --- | --- |")
+        a("| # | Address | Share | Amount | Type |")
+        a("| --- | --- | --- | --- | --- |")
         for i, h in enumerate(holders[:10], 1):
             share = h.get("pct")
+            kind = h.get("kind") or "n/a"
             a(f"| {i} | `{_short(h.get('address'), 6)}` | "
-              f"{'n/a' if share is None else f'{float(share):.2f}%'} | {h.get('ui')} |")
+              f"{'n/a' if share is None else f'{float(share):.2f}%'} | {h.get('ui')} | {kind} |")
         a("")
         hc = prof.get("holder_call") or {}
         if hc.get("url"):
