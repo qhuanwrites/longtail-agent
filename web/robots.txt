@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qhuanwrites.github.io/longtail-agent/sitemap.xml
