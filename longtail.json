@@ -1,0 +1,1695 @@
+{
+ "generated_at": "2026-12-02 20:28 UTC",
+ "rows": [
+  {
+   "id": "chainlink",
+   "symbol": "LINK",
+   "name": "Chainlink",
+   "price": 9.0,
+   "mcap": 6901513683,
+   "chg24": -1.43079,
+   "mint": "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`BCk1GxBKRdoPX3hGXfKxbe6cLENAikuMts9eLxsM7A9S` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`GoFoFfEDgALWRTw5dSY3VZQSwbFpvBEhDv1sFAWzYpbf` can freeze holder accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "coinbase-wrapped-btc",
+   "symbol": "CBBTC",
+   "name": "Coinbase Wrapped BTC",
+   "price": 59685,
+   "mcap": 6445027027,
+   "chg24": -1.24608,
+   "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`CTQE6PMesbH4szKR9Nk5moj9WWUr9MVGP734wYX9wy3p` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`DSFAkPhfrSR95J9oq9Sh8rUetbj5vgFmwiSuHw6rAVnz` can freeze holder accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "48.8% of supply sits in the 10 largest non-pool accounts (2.7 pts are DEX pools, so freely sellable holder share is 48.8%)."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "hashnote-usyc",
+   "symbol": "USYC",
+   "name": "Circle USYC",
+   "price": 1.15,
+   "mcap": 2233454192,
+   "chg24": 2.30421,
+   "mint": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "100.0% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`DZ7j2YLDq7847t2HtCWaDQUTpLJ4BinPGsY8w9Aai63y` can mint new supply at will. It is held by a program (`EMfvuBR8rre2f7sNqdDyPzQW7kgBUsVtxg7nX93YwAdm`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`DZ7j2YLDq7847t2HtCWaDQUTpLJ4BinPGsY8w9Aai63y` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    }
+   ],
+   "holders": 2
+  },
+  {
+   "id": "blackrock-usd-institutional-digital-liquidity-fund",
+   "symbol": "BUIDL",
+   "name": "BlackRock USD Institutional Digital Liquidity Fund",
+   "price": 1.0,
+   "mcap": 1545778619,
+   "chg24": -0.02184,
+   "mint": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "99.8% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ` can mint new supply at will. It is held by a program (`7tXjmbkZVY3Gmg9kDBebcNXT1yC5pyoxxXVLwdbv9tvP`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`APm3MWbXfMMKAWgsDVnxcAGbLjvRxubPu1A8a5SA2kbJ` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "aave",
+   "symbol": "AAVE",
+   "name": "Aave",
+   "price": 97.0,
+   "mcap": 1497018986,
+   "chg24": -1.8082,
+   "mint": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`2qMmvHtRyRHSnhHPBUE5j9B77i4ryF8s6cN2iMyfZuNY` can mint new supply at will."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "jito-staked-sol",
+   "symbol": "JITOSOL",
+   "name": "Jito Staked SOL",
+   "price": 95.4,
+   "mcap": 730759916,
+   "chg24": -1.68148,
+   "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`6iQKfEyhr3bZMotVkW6beNZz5CPAkiwvgV2CTje9pVSS` can mint new supply at will."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "33.0% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "binance-staked-sol",
+   "symbol": "BNSOL",
+   "name": "Binance Staked SOL",
+   "price": 82.87,
+   "mcap": 687304128,
+   "chg24": -2.32603,
+   "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`75NPzpxoh8sXGuSENFMREidq6FMzEx4g2AfcBEB6qjCV` can mint new supply at will."
+    },
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "99.4% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.19% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "superstate-short-duration-us-government-securities-fund-ustb",
+   "symbol": "USTB",
+   "name": "Invesco Short Duration US Government Securities Fund",
+   "price": 11.3,
+   "mcap": 663896609,
+   "chg24": 0.52113,
+   "mint": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`EfkJFKtVcpo8sgQGWLoaYcutxNdmqed81wdCcpn7egdz` can mint new supply at will."
+    },
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "99.9% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`2Yq4T3mPNfjtEyTxSbRjRKqLf1pwbTasuCQrWe6QpM7x` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "janus-henderson-anemoy-aaa-clo-fund",
+   "symbol": "JAAA",
+   "name": "Janus Henderson Anemoy AAA CLO Fund",
+   "price": 1.059,
+   "mcap": 613022960,
+   "chg24": 0.04401,
+   "mint": "AAAJXeGjpKu7W3X4QTSU4pm1Wbj4G2LPcdg7A6xJLLyG",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`BUo4FKP1hSAZ1zcNGzJHTS1V9zcQM8fzUFpYj1NboRK4` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`BUo4FKP1hSAZ1zcNGzJHTS1V9zcQM8fzUFpYj1NboRK4` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    }
+   ],
+   "holders": 6
+  },
+  {
+   "id": "ignition-fbtc",
+   "symbol": "FBTC",
+   "name": "Function FBTC",
+   "price": 59715,
+   "mcap": 488126464,
+   "chg24": -1.44581,
+   "mint": "3orqhCKM5admbcHkHQhRAEKbXhUT5VPgsQqz7fBa6QdF",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "89.1% of supply sits in the 10 largest non-pool accounts (10.9 pts are DEX pools, so freely sellable holder share is 89.1%)."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`H8g2EgYgBMzmGQNwaCXwBnzc8F7k4fjmGksz2fvQQHwJ` can mint new supply at will. It is held by a program (`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`H8g2EgYgBMzmGQNwaCXwBnzc8F7k4fjmGksz2fvQQHwJ` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.08% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "payfi-strategy-token-usdc",
+   "symbol": "PSTUSDC",
+   "name": "PayFi Strategy Token USDC",
+   "price": 1.15,
+   "mcap": 432702483,
+   "chg24": 1.7132,
+   "mint": "59obFNBzyTBGowrkif5uK7ojS58vsuWz3ZCvg6tfZAGw",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`9936VFvgRmW1STvdgeyPQaKHDx5DwBtbhZkT3HcdL3QK` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "hastra-prime",
+   "symbol": "PRIME",
+   "name": "Hastra PRIME",
+   "price": 1.073,
+   "mcap": 418284681,
+   "chg24": 0.77086,
+   "mint": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`EtnHujEkqJJbgfTA2aC6vgZp8DVgwG6KdBxt9V1J31KK` can mint new supply at will."
+    },
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "87.3% of supply sits in the 10 largest non-pool accounts (4.0 pts are DEX pools, so freely sellable holder share is 87.3%)."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`YBRBjnVxo7Cik6xwxMxkZMjAcytSW25efgk5ZPgojJU` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.44% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "jupiter-staked-sol",
+   "symbol": "JUPSOL",
+   "name": "Jupiter Staked SOL",
+   "price": 88.78,
+   "mcap": 381867915,
+   "chg24": -1.47213,
+   "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`EMjuABxELpYWYEwjkKmQKBNCwdaFAy4QYAs6W9bDQDNw` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.04% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "raydium",
+   "symbol": "RAY",
+   "name": "Raydium",
+   "price": 1.34,
+   "mcap": 360590490,
+   "chg24": -1.93336,
+   "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "82.9% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "ousg",
+   "symbol": "OUSG",
+   "name": "Ondo Short-Term U.S. Government Bond Fund",
+   "price": 117.47,
+   "mcap": 315916052,
+   "chg24": -0.04105,
+   "mint": "i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`6ViaRWzv7p56RfP1A9Hxy2ctu9kfE3XL43SxWuq3E4cE` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`6ViaRWzv7p56RfP1A9Hxy2ctu9kfE3XL43SxWuq3E4cE` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    }
+   ],
+   "holders": 0
+  },
+  {
+   "id": "drift-staked-sol",
+   "symbol": "DSOL",
+   "name": "Drift Staked SOL",
+   "price": 128.92,
+   "mcap": 294395677,
+   "chg24": null,
+   "mint": "Dso1bDeDjCQxTrWHqUUi63oBvV7Mdm6WaobLbQ7gnPQ",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`6727ZvQ2YEz8jky1Z9fqDFG5mYuAvC9G34o2MxwzmrUK` can mint new supply at will."
+    },
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "99.4% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "grass",
+   "symbol": "GRASS",
+   "name": "Grass",
+   "price": 0.369343,
+   "mcap": 270498282,
+   "chg24": -4.43735,
+   "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`31rYartQwHeBMjAe2MgGpffGV57fQY3kug4BDN8tLGqQ` can mint new supply at will."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "32.0% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "spx6900",
+   "symbol": "SPX",
+   "name": "SPX6900",
+   "price": 0.279725,
+   "mcap": 260319804,
+   "chg24": -1.04764,
+   "mint": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7` can mint new supply at will."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "olympus",
+   "symbol": "OHM",
+   "name": "Olympus",
+   "price": 15.35,
+   "mcap": 228430046,
+   "chg24": 1.27499,
+   "mint": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`AcqW2Wb9GQnA1Yf57iVnHuWQA5bkPKe3brXNi8ehASmR` can mint new supply at will."
+    },
+    {
+     "level": "HIGH",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "100.0% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`GoFoFfEDgALWRTw5dSY3VZQSwbFpvBEhDv1sFAWzYpbf` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.16% of market cap."
+    }
+   ],
+   "holders": 3
+  },
+  {
+   "id": "hastra-wrapped-ylds",
+   "symbol": "WYLDS",
+   "name": "Hastra Wrapped YLDS",
+   "price": 0.999125,
+   "mcap": 227058003,
+   "chg24": null,
+   "mint": "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`AJuGsS1NrHgxpHgUu7AgCvshFGL8WdRwxks9sfAVhNQM` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`8A18H7n3atDfQsN8rLvt98hj5WZJWwhqqR8digDvbia6` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "dfdv-staked-sol",
+   "symbol": "DFDVSOL",
+   "name": "DFDV Staked SOL",
+   "price": 116.55,
+   "mcap": 215565946,
+   "chg24": null,
+   "mint": "sctmB7GPi5L2Q5G9tUSzXvhZ4YiDMEGcRov9KfArQpx",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`7cWNhDsHe1m36ttDkJVBgbee1hRFvPqWZT2iWaBAyYGW` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "45.1% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "gate-wrapped-btc",
+   "symbol": "GTBTC",
+   "name": "Gate Wrapped BTC",
+   "price": 59967,
+   "mcap": 207705014,
+   "chg24": -1.32312,
+   "mint": "gtBTCGWvSRYYoZpU9UZj6i3eUGUpgksXzzsbHk2K9So",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`9qxUFQ6gnv8esAT7KPQZD2vdYd4ugjiLh9N2XmRyXvpm` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`4mDhg2nqP5vQq4e11vH7pUe49EL4NeN9PZALTHGjJqLk` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.01% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "100.0% of supply sits in the 10 largest non-pool accounts. Expected for a wrapped asset: the custodian holds the backing."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 2
+  },
+  {
+   "id": "starknet",
+   "symbol": "STRK",
+   "name": "Starknet",
+   "price": 0.02591076,
+   "mcap": 204545883,
+   "chg24": -10.13951,
+   "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`FvULawNPGBbuwYus74ECaQoV1oH9Tk6XPN7VPN51NYds` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Concentrated holder base",
+     "text": "62.7% of supply sits in the 10 largest non-pool accounts (7.1 pts are DEX pools, so freely sellable holder share is 62.7%)."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "wrapped-bitcoin",
+   "symbol": "WBTC",
+   "name": "Wrapped Bitcoin",
+   "price": 59742,
+   "mcap": 7003719349,
+   "chg24": -1.45724,
+   "mint": "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`8qAJSTfLJH7MWDMDGTNEFCijHXHmd5gxu22erUnQ9zt8` can mint new supply at will. It is held by a program (`GTkcUnQCncDf24pwxkksGNuo9PrVFY2YFkiN8u922XSp`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`FUXC8WVozNJGz3CXpf9iwgFAW7bPLmySkLog79Rmph8z` can freeze holder accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "83.0% of supply sits in the 10 largest non-pool accounts (5.4 pts are DEX pools, so freely sellable holder share is 83.0%). Expected for a wrapped asset: the custodian holds the backing."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "ondo-us-dollar-yield",
+   "symbol": "USDY",
+   "name": "Ondo US Dollar Yield",
+   "price": 1.16,
+   "mcap": 2376391930,
+   "chg24": 0.03844,
+   "mint": "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`8n2uiRUd1A9NN78PKESkJe6k6zMqtKCZh3MrK1j9qkB1` can mint new supply at will. It is held by a program (`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Concentrated holder base",
+     "text": "59.3% of supply sits in the 10 largest non-pool accounts (10.6 pts are DEX pools, so freely sellable holder share is 59.3%)."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.18% of market cap."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "pax-gold",
+   "symbol": "PAXG",
+   "name": "PAX Gold",
+   "price": 3653.39,
+   "mcap": 1634272076,
+   "chg24": 1.26221,
+   "mint": "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`vrmi2ELTKnUYZnNMiv6nkZv5SKptA2uu9nFSYrehgj1` can mint new supply at will. It is held by a program (`TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk` can freeze holder accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "26.9% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "ethena",
+   "symbol": "ENA",
+   "name": "Ethena",
+   "price": 0.107297,
+   "mcap": 1445805836,
+   "chg24": -1.3879,
+   "mint": "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`D2hZiYnFqNS9YgNRoDtK7zajKjxc68139niZ1MmD8aae` can mint new supply at will. It is held by a program (`5sVQd9aeB4GtFA3PFRK7gkGCNCQzovxh7faaGccwQXuU`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "29.6% of supply sits in the 10 largest non-pool accounts (3.4 pts are DEX pools, so freely sellable holder share is 29.6%)."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "ethena-staked-usde",
+   "symbol": "SUSDE",
+   "name": "Ethena Staked USDe",
+   "price": 1.26,
+   "mcap": 1057139868,
+   "chg24": -0.79235,
+   "mint": "Eh6XEPhSwoLv5wFApukmnaVSHQ6sAnoD9BmgmwQoN2sN",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`D27Yp9iR2UAgD8BkBbWrHeK6MooSQu353NJm3SVmEvXw` can mint new supply at will. It is held by a program (`CKsfN2UvdF6BxWmt12576GN4EtLynA7MxSqEm6jrCqMh`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`EWZCJs2JRo3tMKgDt8FGx7MccD8sKv4QEcdsY9ZhVKZA` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.28% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "open-usd",
+   "symbol": "OUSD",
+   "name": "Open USD",
+   "price": 0.998744,
+   "mcap": 1052727944,
+   "chg24": 1.69602,
+   "mint": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.08% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`EBArgZpd8iv7QRgUFhCasaHxck5oujhHNCkonoa1kEKA` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`H2UbwLLJAen1W2z6oRCYqZCFo6BidkU4QFDw2eWxL9W4` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "40.4% of supply sits in the 10 largest non-pool accounts (4.3 pts are DEX pools, so freely sellable holder share is 40.4%)."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "pump-fun",
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "price": 0.00293796,
+   "mcap": 1031246208,
+   "chg24": -1.10714,
+   "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Concentrated holder base",
+     "text": "59.6% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "jupiter-exchange-solana",
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "price": 0.238666,
+   "mcap": 791274337,
+   "chg24": -3.43529,
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Concentrated holder base",
+     "text": "63.3% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "render-token",
+   "symbol": "RENDER",
+   "name": "Render",
+   "price": 1.29,
+   "mcap": 715817560,
+   "chg24": -1.49995,
+   "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`CFyeujXVymxgP2YR9kLbPsaCv2rKrtXMWtJ3EbAN2pdc` can mint new supply at will. It is held by a program (`circiqFCstNzaFBji1udQ6txgQBrn29pVSYHNJQo3wZ`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`3LNxAhNnQpbCPcvgiamZhUbBugZTzxbjhcMwJ5jE65r5` can freeze holder accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "40.3% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "jupiter-perpetuals-liquidity-provider-token",
+   "symbol": "JLP",
+   "name": "Jupiter Perpetuals Liquidity Provider Token",
+   "price": 3.68,
+   "mcap": 672550970,
+   "chg24": -0.75393,
+   "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49` can mint new supply at will. It is held by a program (`PERPHjGBqRHArX4DySjwM6UJHiR3sWAatqfdBS2qQJu`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.45% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "injective-protocol",
+   "symbol": "INJ",
+   "name": "Injective",
+   "price": 6.14,
+   "mcap": 613194732,
+   "chg24": -2.09405,
+   "mint": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`5uVJjzgHV5a3o7cn9ynR2wXDA9i3dXwiBxBMRG5wYYKn` can mint new supply at will. It is held by a program (`6N5uuDXo3NUdF9Ea732d7rZxNNp1gJdYGt1wuBWJoFLt`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "33.7% of supply sits in the 10 largest non-pool accounts (10.3 pts are DEX pools, so freely sellable holder share is 33.7%)."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "syrupusdc",
+   "symbol": "SYRUPUSDC",
+   "name": "syrupUSDC",
+   "price": 1.19,
+   "mcap": 603596801,
+   "chg24": 0.24883,
+   "mint": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.11% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`8NuBdT239xkFJVSytBDokhePuGEXw8r6itvQSN5RfKnN` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`76QpxAGtsrbwP5nmdCVHyQe2AHVML7cqhxF9FpBxLJjp` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "pancakeswap-token",
+   "symbol": "CAKE",
+   "name": "PancakeSwap",
+   "price": 1.55,
+   "mcap": 490132779,
+   "chg24": -1.66499,
+   "mint": "4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`2r1KQ7hAPLpuWLVKpNVhKyxxCQ36mLhE74sRsa2z39Ax` can mint new supply at will. It is held by a program (`4S4vn2PZubb8BukEJsXEGdcuTYCgnnwaaona6YMLM4dS`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`B8QbApqemf987jBEusvtc9vFnpsnDFNm1mQRmZtjv4wV` can freeze holder accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "susdai",
+   "symbol": "SUSDAI",
+   "name": "Staked USDai",
+   "price": 1.13,
+   "mcap": 399108591,
+   "chg24": 0.14019,
+   "mint": "sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`EFHsswyND6b1D6SDyp4xxQqUBWh7tZKQUr9ZNxudoRYe` can mint new supply at will. It is held by a program (`TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`5dnCPcdGKQ5CToUq4AbafWN2aP7aU9UQTENgzbNHjQw8` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Concentrated holder base",
+     "text": "56.5% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "world-liberty-financial",
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "price": 0.01319024,
+   "mcap": 351499098,
+   "chg24": -9.45348,
+   "mint": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Large dilution overhang",
+     "text": "FDV is 3.6x market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`9K2KxrYBDQSUTWqPfg2rv4U9ewVbGkbLP4DoSNVXiw6X` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`2LoNg8b8wYneseTQ4FYEVQxSJWp12tsLE799oUdYPDHB` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "81.0% of supply sits in the 10 largest non-pool accounts (5.2 pts are DEX pools, so freely sellable holder share is 81.0%). Expected for a stablecoin: issuer and treasury wallets hold the float."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "solv-btc",
+   "symbol": "SOLVBTC",
+   "name": "Solv Protocol BTC",
+   "price": 59539,
+   "mcap": 345017603,
+   "chg24": -1.40136,
+   "mint": "SoLvHDFVstC74Jr9eNLTDoG4goSUsn1RENmjNtFKZvW",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`Fy1qxnjucTtbLgniZRz8UmdPXet6YyxXCz4HkDz5fBKs` can mint new supply at will. It is held by a program (`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`4cPFyaxcDbXozAHtQB2s6Z4yHuCJCdwEHeNnWdmRLCLh` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Concentrated holder base",
+     "text": "68.2% of supply sits in the 10 largest non-pool accounts (0.1 pts are DEX pools, so freely sellable holder share is 68.2%)."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.02% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "usdtb",
+   "symbol": "USDTB",
+   "name": "USDtb",
+   "price": 0.999059,
+   "mcap": 317216152,
+   "chg24": -0.00325,
+   "mint": "8yXrtJ54jZtE84xEBzTESKuegjcAkAuDrdAhRd8i8n3T",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.13% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`C2QJ4HKLWzWRNprAmKoyd6YqXouVHFZuLKujdqtF4ZDt` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`FiV6goxf5fYfw9y7XwuG8bVAG6bqTb1sR1rrLomjkXa3` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "99.4% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "lombard-staked-btc",
+   "symbol": "LBTC",
+   "name": "Lombard BTC",
+   "price": 59853,
+   "mcap": 315896253,
+   "chg24": -1.61539,
+   "mint": "LBTCgU4b3wsFKsPwBn1rRZDx5DoFutM6RPiEt1TPDsY",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`2SrdQEtsVEWa3tofTWnUUVKnrqgCX4jXjHxBMrMsw2ma` can mint new supply at will. It is held by a program (`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`HzCyQqcAoxAHeqHAWH1RQbfw7GNUzinqSWideGj7ZtEE` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.05% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "32.2% of supply sits in the 10 largest non-pool accounts."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "apxusd",
+   "symbol": "APXUSD",
+   "name": "apxUSD",
+   "price": 0.986161,
+   "mcap": 274445502,
+   "chg24": 0.45747,
+   "mint": "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.15% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`pVrU5baovRPoQfaqHMvB1E1HdQvx6dBBFvheN8MzkRE` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`5CcTTUPtSxF1iB5d2fGR7gYHbUBHL1orwzbuZdQGJ1CG` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "virtual-protocol",
+   "symbol": "VIRTUAL",
+   "name": "Virtuals Protocol",
+   "price": 0.361856,
+   "mcap": 238019215,
+   "chg24": 0.02259,
+   "mint": "3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`73M3HYPrymxxahrpDWoi3PTVkyyihn8PaDsdU7gHR78m` can mint new supply at will. It is held by a program (`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`CseLuNiqshU7H76PYQTNdtxeztUx6iZUZmWXa2DvAJfF` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Concentrated holder base",
+     "text": "73.9% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "official-trump",
+   "symbol": "TRUMP",
+   "name": "Official Trump",
+   "price": 0.788589,
+   "mcap": 231716823,
+   "chg24": -8.88148,
+   "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Large dilution overhang",
+     "text": "FDV is 3.4x market cap."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "tbtc",
+   "symbol": "TBTC",
+   "name": "tBTC",
+   "price": 59611,
+   "mcap": 211427833,
+   "chg24": -1.34262,
+   "mint": "6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Mint authority is still live",
+     "text": "`2PfR3xUdMS8xHUhE9H47dy2Ro3Ww9agP5GdnNoKj3Vtf` can mint new supply at will. It is held by a program (`Gj93RRt6QB7FjmyokAD5rcMAku7pq3Fk2Aa8y6nNbwsV`), not a personal wallet: still a risk, but not a one-key rug."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "29.3% of supply sits in the 10 largest non-pool accounts (2.5 pts are DEX pools, so freely sellable holder share is 29.3%)."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "tether",
+   "symbol": "USDT",
+   "name": "Tether",
+   "price": 0.999096,
+   "mcap": 173228870167,
+   "chg24": 0.0186,
+   "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Concentrated holder base",
+     "text": "59.4% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "usd-coin",
+   "symbol": "USDC",
+   "name": "USDC",
+   "price": 0.99947,
+   "mcap": 68621057260,
+   "chg24": -0.40134,
+   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "31.5% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "usds",
+   "symbol": "USDS",
+   "name": "USDS",
+   "price": 0.999846,
+   "mcap": 6990501018,
+   "chg24": -0.16256,
+   "mint": "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`BEvTHkTyXooyaJzP8egDUC7WQK8cyRrq5WvERZNWhuah` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`AYPtjx4Hc8us1ikULUedkmZ3wtiD6tmL7gK3qe4V3oHt` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "49.7% of supply sits in the 10 largest non-pool accounts (9.7 pts are DEX pools, so freely sellable holder share is 49.7%)."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "ethena-usde",
+   "symbol": "USDE",
+   "name": "Ethena USDe",
+   "price": 0.999228,
+   "mcap": 4822533243,
+   "chg24": -0.65488,
+   "mint": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`4x3oQtX4MhjTKGBeXDZbtTSLZ9cUWo5waN2UChAuthtS` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "global-dollar",
+   "symbol": "USDG",
+   "name": "Global Dollar",
+   "price": 0.999935,
+   "mcap": 2605146961,
+   "chg24": 0.17221,
+   "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`8kC6WyMQvcKynL3oXxJdH1aH6sEpuL4KQHX2tY8nDkwy` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Concentrated holder base",
+     "text": "55.3% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "usd1-wlfi",
+   "symbol": "USD1",
+   "name": "USD1",
+   "price": 0.998752,
+   "mcap": 2407652411,
+   "chg24": -0.66487,
+   "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`BQh68x9D7TDqgJUXiJX1BsD1eR7kkV978owqwBEftpwK` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`84ssq8Ud2WRzxVCuEmPa9xLPBUt4odmB8wuE8svZkh71` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "96.5% of supply sits in the 10 largest non-pool accounts (1.8 pts are DEX pools, so freely sellable holder share is 96.5%). Expected for a stablecoin: issuer and treasury wallets hold the float."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "paypal-usd",
+   "symbol": "PYUSD",
+   "name": "PayPal USD",
+   "price": 0.999816,
+   "mcap": 2315615355,
+   "chg24": -0.03288,
+   "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`DRXA1H9SjZPyPCEeuAWpfwk8GqVW6dZsKFAtdfpFwApX` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "81.6% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "wrapped-solana",
+   "symbol": "WSOL",
+   "name": "Wrapped SOL",
+   "price": 72.63,
+   "mcap": 1010790512,
+   "chg24": -1.45588,
+   "mint": "So11111111111111111111111111111111111111112",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "43.9% of supply sits in the 10 largest non-pool accounts (1.4 pts are DEX pools, so freely sellable holder share is 43.9%)."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "usdgo",
+   "symbol": "USDGO",
+   "name": "USDGO",
+   "price": 0.9997,
+   "mcap": 957588484,
+   "chg24": 0.00782,
+   "mint": "72puLt71H93Z9CzHuBRTwFpL4TG3WZUhnoCC7p8gxigu",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`C2QJ4HKLWzWRNprAmKoyd6YqXouVHFZuLKujdqtF4ZDt` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`FiV6goxf5fYfw9y7XwuG8bVAG6bqTb1sR1rrLomjkXa3` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "91.7% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "euro-coin",
+   "symbol": "EURC",
+   "name": "EURC",
+   "price": 1.083,
+   "mcap": 497333752,
+   "chg24": -0.75822,
+   "mint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`Hy9168u7b2Toujh8SJKtKK8DWbyaBbXPzxm337R4o4XY` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`6FF2CPcL6fat16QVJH6W27DeBcX7TSqbwY3a5wtyVJLC` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "49.3% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "sofiusd",
+   "symbol": "SOFID",
+   "name": "SoFiUSD",
+   "price": 0.999122,
+   "mcap": 390998750,
+   "chg24": -1.42318,
+   "mint": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`ApCJFZLJa6ZKW5i599AQcsJbRuePvX9f8hLNzC6zq81t` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`AJ7yvciE9bn1m1hrFBtKB1fS3K5eYfJwUoNk3nZDp1XS` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Top 10 accounts hold most of the supply",
+     "text": "99.5% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "pyth-network",
+   "symbol": "PYTH",
+   "name": "Pyth Network",
+   "price": 0.04928754,
+   "mcap": 387474531,
+   "chg24": -1.42593,
+   "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "38.7% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "re-protocol-reusd",
+   "symbol": "REUSD",
+   "name": "Re Protocol reUSD",
+   "price": 1.12,
+   "mcap": 329286370,
+   "chg24": -0.14026,
+   "mint": "2uxaYT1fVrp6Fg2BrxQcyKSW91hefM6dG9krpbeDiirT",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`ALGjEEQcjtJS7aQXvDPoFTLdp74t1ub9w8rVwKbsSHB2` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`8trS7JTXGHrHmzE5UUnV1iJ11ipK3tkFZESHdeK2JETn` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "pudgy-penguins",
+   "symbol": "PENGU",
+   "name": "Pudgy Penguins",
+   "price": 0.00448365,
+   "mcap": 281675780,
+   "chg24": -0.53858,
+   "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Notable holder concentration",
+     "text": "44.8% of supply sits in the 10 largest non-pool accounts."
+    }
+   ],
+   "holders": 10
+  },
+  {
+   "id": "onyc",
+   "symbol": "ONYC",
+   "name": "OnRe Tokenized Reinsurance",
+   "price": 1.17,
+   "mcap": 266391353,
+   "chg24": 1.26738,
+   "mint": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+   "level": "LOW",
+   "flags": [
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`AbpE5YLpdpxj2jRczG9P341Jicf67NvZsaZYrATbMnNX` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`45YnzauhsBM8CpUz96Djf8UG5vqq2Dua62wuW9H3jaJ5` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    }
+   ],
+   "holders": 10
+  }
+ ]
+}
