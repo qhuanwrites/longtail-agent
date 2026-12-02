@@ -194,6 +194,7 @@ def score(prof):
     holders = prof.get("holders") or []
     cats = " ".join(prof.get("categories") or []).lower()
     is_stable = "stablecoin" in cats
+    is_wrapped = "wrapped" in cats
 
     # A stablecoin is *supposed* to keep mint authority: supply has to grow with
     # demand. Same for freeze authority, which is how issuers block sanctioned
@@ -252,11 +253,16 @@ def score(prof):
             note = (f" ({', '.join(parts)}, so freely sellable holder share is {effective:.1f}%)"
                     if parts else "")
             if effective >= 80:
-                flags.append(("HIGH", "Top 10 accounts hold most of the supply",
-                              f"{effective:.1f}% of supply sits in the 10 largest non-pool accounts{note}.",
+                lvl = "LOW" if (is_stable or is_wrapped) else "HIGH"
+                why = (" Expected for a stablecoin: issuer and treasury wallets hold the float."
+                       if is_stable else
+                       " Expected for a wrapped asset: the custodian holds the backing." if is_wrapped else "")
+                flags.append((lvl, "Top 10 accounts hold most of the supply",
+                              f"{effective:.1f}% of supply sits in the 10 largest non-pool accounts{note}.{why}",
                               "largest token accounts"))
             elif effective >= 50:
-                flags.append(("MEDIUM", "Concentrated holder base",
+                lvl = "LOW" if (is_stable or is_wrapped) else "MEDIUM"
+                flags.append((lvl, "Concentrated holder base",
                               f"{effective:.1f}% of supply sits in the 10 largest non-pool accounts{note}.",
                               "largest token accounts"))
             elif effective >= 25:
