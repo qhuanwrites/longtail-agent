@@ -3,6 +3,7 @@
 Used for the onchain half of the due-diligence memo:
   * mint account  -> supply, decimals, mint authority, freeze authority
   * largest token accounts -> holder concentration
+  * account owners -> tells a real holder apart from a DEX pool vault
 No third-party SDK, no API key: the public mainnet-beta endpoint is enough.
 Public endpoints rate-limit aggressively, so every call retries with backoff.
 """
@@ -86,3 +87,10 @@ class Solana:
             return rows, rec
         except Exception:
             return None, rec
+
+    def accounts(self, addresses, label="accounts"):
+        """getMultipleAccounts -> list of account objects (or None), same order."""
+        if not addresses:
+            return [], None
+        res, rec = self._rpc("getMultipleAccounts", [list(addresses), {"encoding": "jsonParsed"}], label)
+        return (res or {}).get("value") or [], rec
