@@ -32,6 +32,21 @@ your tokens. No wallet, no sign-up.
 It runs entirely in the browser: Coingecko for price and size, GeckoTerminal for
 pool liquidity, and a Solana mainnet read for the mint and freeze authorities.
 
+## The long tail, scanned daily
+
+**[Long tail risk scan](https://qhuanwrites.github.io/longtail-agent/longtail.html)** —
+60 Solana tokens from the Coingecko universe, each one checked on-chain for live mint
+authority, freeze authority and real holder concentration (DEX pools and staked
+balances are subtracted first). The page is rebuilt every morning by
+[this workflow](.github/workflows/longtail.yml), so the numbers are never stale.
+
+```
+$ python longtail.py --limit 60 --out longtail.html --json-out longtail.json
+  1 USDT       MEDIUM flags=3
+  2 USDC       LOW    flags=3
+  3 WBTC       HIGH   flags=4
+```
+
 ## Why this exists
 
 An LLM asked "is this token safe?" will happily invent a liquidity number. For
