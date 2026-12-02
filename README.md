@@ -94,7 +94,7 @@ to grow supply, so the same fact is context rather than a red flag.
 
 The memo has six sections — market snapshot, liquidity and venues, Solana onchain
 facts, holder concentration, risk flags, and a numbered source list with the HTTP
-status and timestamp of every call. See `samples/` for real runs.
+status and timestamp of every call. See `bonk.md`, `usdc.md`, `sol.md` and `scan.md` in this repo for real runs.
 
 ## Layout
 
@@ -144,5 +144,5 @@ of supply sits in ten accounts — exactly the kind of thing a screenshot-free
 
 | | |
 | --- | --- |
-| ![single memo](docs/screenshot-memo.png) | ![batch scan](docs/screenshot-scan.png) |
+| ![single memo](screenshot-memo.png) | ![batch scan](screenshot-scan.png) |
 | One token, full memo | Watchlist scan |
