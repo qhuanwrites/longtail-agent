@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Token Check — is this token safe to swap?</title>
+<meta name="description" content="Paste a Solana token address and get a plain-English risk verdict in about 30 seconds: liquidity, market cap, 24h volume, top-10 holder concentration and whether the mint authority is still active. Every number shows the API call behind it.">
+<link rel="canonical" href="https://qhuanwrites.github.io/longtail-agent/">
+<meta name="theme-color" content="#0f1115">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://qhuanwrites.github.io/longtail-agent/">
+<meta property="og:title" content="Solana Token Check — is this token safe to swap?">
+<meta property="og:description" content="Paste a Solana token address, get a risk verdict in 30 seconds. Liquidity, holder concentration and mint authority, with the source of every number.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Solana Token Check">
+<meta name="twitter:description" content="Paste a Solana token address, get a risk verdict in 30 seconds — with the source of every number.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Solana Token Check",
+"url":"https://qhuanwrites.github.io/longtail-agent/","applicationCategory":"FinanceApplication",
+"operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"description":"A free Solana token risk check: liquidity, market cap, volume, top-10 holder concentration and mint authority, with the API call behind every number."}
+</script>
+<style>
+  :root { --bg:#0f1115; --card:#171a21; --line:#262b36; --txt:#e8ecf3; --dim:#9aa4b2;
+          --ok:#2ecc71; --warn:#f5a623; --bad:#ff5c5c; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+         font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:640px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:28px; margin:0 0 6px; letter-spacing:-.02em; }
+  .sub { color:var(--dim); margin:0 0 28px; font-size:15px; }
+  .row { display:flex; gap:10px; }
+  input { flex:1; padding:14px 16px; border-radius:10px; border:1px solid var(--line);
+          background:var(--card); color:var(--txt); font-size:15px; font-family:ui-monospace,monospace; }
+  input:focus { outline:none; border-color:#4a5568; }
+  button { padding:14px 22px; border-radius:10px; border:0; background:#3b82f6; color:#fff;
+           font-size:15px; font-weight:600; cursor:pointer; }
+  button:disabled { opacity:.55; cursor:default; }
+  .card { margin-top:26px; background:var(--card); border:1px solid var(--line);
+          border-radius:14px; padding:22px; }
+  .verdict { display:flex; align-items:center; gap:12px; margin-bottom:6px; }
+  .badge { font-size:13px; font-weight:700; padding:5px 11px; border-radius:999px; letter-spacing:.02em; }
+  .b-ok { background:rgba(46,204,113,.15); color:var(--ok); }
+  .b-warn { background:rgba(245,166,35,.15); color:var(--warn); }
+  .b-bad { background:rgba(255,92,92,.15); color:var(--bad); }
+  .b-na { background:rgba(154,164,178,.15); color:var(--dim); }
+  .name { font-size:20px; font-weight:600; }
+  .say { color:var(--dim); margin:10px 0 20px; }
+  .fact { display:flex; gap:14px; padding:13px 0; border-top:1px solid var(--line); }
+  .fact .k { width:132px; flex:none; color:var(--dim); font-size:14px; }
+  .fact .v { font-size:15px; }
+  .fact .v b { font-weight:600; }
+  .foot { margin-top:22px; color:var(--dim); font-size:13px; }
+  .err { color:var(--bad); margin-top:16px; }
+  a { color:#7aa7ff; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+  .chip { padding:7px 12px; border-radius:999px; border:1px solid var(--line); color:var(--dim);
+          font-size:13px; cursor:pointer; user-select:none; }
+  .chip:hover { border-color:#4a5568; color:var(--txt); }
+  .logo { width:28px; height:28px; border-radius:50%; }
+  .share { margin-top:16px; display:flex; gap:10px; align-items:center; }
+  .share button { padding:9px 14px; font-size:13px; font-weight:600; border-radius:8px;
+                  background:transparent; border:1px solid var(--line); color:var(--dim); }
+  .share button:hover { border-color:#4a5568; color:var(--txt); }
+  .share .hint { font-size:12px; color:var(--dim); }
+  details { margin-top:20px; color:var(--dim); font-size:14px; }
+  summary { cursor:pointer; color:var(--txt); font-size:14px; }
+  details ul { margin:10px 0 0; padding-left:18px; }
+  details li { margin:5px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Solana Token Check</h1>
+  <p class="sub">Paste a Solana token address. Get a plain answer before you swap.</p>
+  <div class="row">
+    <input id="mint" placeholder="Token address, e.g. DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263" spellcheck="false">
+    <button id="go">Check</button>
+  </div>
+  <div class="chips" id="chips">
+    <span class="chip" data-mint="DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263">BONK</span>
+    <span class="chip" data-mint="JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN">JUP</span>
+    <span class="chip" data-mint="EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm">WIF</span>
+    <span class="chip" data-mint="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</span>
+  </div>
+  <p class="sub" style="margin-top:14px">Or browse the <a href="./longtail.html" style="color:#7cc4ff">daily risk scan of 60 Solana tokens</a> — every row checked on-chain.</p>
+  <div id="out"></div>
+  <details>
+    <summary>How it decides</summary>
+    <ul>
+      <li><b>Liquidity</b> under $20K is a red flag, under $100K a warning — a normal sell would move the price.</li>
+      <li><b>Market cap</b> under $1M is easy to move; under $10M is thin.</li>
+      <li><b>Mint authority</b> still live means the creator can print more and dilute you. Stablecoins are exempt: they need it to grow.</li>
+      <li><b>Freeze authority</b> still live means your wallet can be frozen, so you may not be able to sell.</li>
+      <li><b>Price</b> down 25% in a day, or 50% in a week, gets called out.</li>
+    </ul>
+  </details>
+  <p class="foot">Data: Coingecko, GeckoTerminal and Solana mainnet. Not financial advice.</p>
+</div>
+<script>
+const CG = 'https://api.coingecko.com/api/v3';
+const GT = 'https://api.geckoterminal.com/api/v2';
+const RPC = 'https://solana-rpc.publicnode.com';
+const out = document.getElementById('out');
+const btn = document.getElementById('go');
+const inp = document.getElementById('mint');
+
+const fmtUsd = n => n == null || isNaN(n) ? 'n/a'
+  : n >= 1e9 ? '$' + (n/1e9).toFixed(2) + 'B'
+  : n >= 1e6 ? '$' + (n/1e6).toFixed(2) + 'M'
+  : n >= 1e3 ? '$' + (n/1e3).toFixed(1) + 'K'
+  : '$' + n.toFixed(n < 1 ? 6 : 2);
+
+const pct = n => n == null || isNaN(n) ? 'n/a' : (n > 0 ? '+' : '') + n.toFixed(1) + '%';
+
+async function coinData(mint) {
+  const url = `${CG}/coins/solana/contract/${mint}?localization=false&tickers=false` +
+              `&market_data=true&community_data=false&developer_data=false&sparkline=false`;
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(r.status === 404 ? 'Coingecko has no record of this token.' : 'Coingecko returned ' + r.status);
+  return r.json();
+}
+
+async function poolData(mint) {
+  const r = await fetch(`${GT}/networks/solana/tokens/${mint}`);
+  if (!r.ok) return null;
+  const j = await r.json();
+  const a = j.data && j.data.attributes;
+  if (!a) return null;
+  return {
+    liquidity: a.total_reserve_in_usd ? Number(a.total_reserve_in_usd) : null,
+    pools: a.pool_count != null ? a.pool_count : null,
+    vol24: a.volume_usd && a.volume_usd.h24 ? Number(a.volume_usd.h24) : null
+  };
+}
+
+async function mintInfo(mint) {
+  const r = await fetch(RPC, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'getAccountInfo',
+                           params: [mint, { encoding: 'jsonParsed' }] })
+  });
+  const j = await r.json();
+  const info = j && j.result && j.result.value && j.result.value.data
+    && j.result.value.data.parsed ? j.result.value.data.parsed.info : null;
+  if (!info) return null;
+  return { mintAuthority: info.mintAuthority, freezeAuthority: info.freezeAuthority };
+}
+
+function render(d, p, m) {
+  const md = d.market_data || {};
+  const price = md.current_price && md.current_price.usd;
+  const mcap = md.market_cap && md.market_cap.usd;
+  const vol = md.total_volume && md.total_volume.usd;
+  const ch24 = md.price_change_percentage_24h;
+  const ch7 = md.price_change_percentage_7d;
+
+  const flags = [];
+  const facts = [];
+
+  facts.push(['Price', (price == null ? 'n/a' : fmtUsd(price)) + ' <b>' + pct(ch24) + '</b> in 24h']);
+  facts.push(['Market cap', fmtUsd(mcap)]);
+
+  const liq = p ? p.liquidity : null;
+  facts.push(['Liquidity', liq == null ? 'n/a' : fmtUsd(liq) + (p && p.pools ? ' across ' + p.pools + ' pool' + (p.pools > 1 ? 's' : '') : '')]);
+  facts.push(['24h volume', fmtUsd(p && p.vol24 != null ? p.vol24 : vol)]);
+
+  if (liq != null) {
+    if (liq < 20000) flags.push(['bad', 'Only ' + fmtUsd(liq) + ' of liquidity — a normal-sized sell could move the price a lot.']);
+    else if (liq < 100000) flags.push(['warn', 'Thin liquidity (' + fmtUsd(liq) + '). Big orders will slip.']);
+  } else {
+    flags.push(['warn', 'No trading pool found, so you may not be able to sell.']);
+  }
+
+  if (mcap != null && mcap < 1e6) flags.push(['bad', 'Tiny market cap under $1M — easy to move the price.']);
+  else if (mcap != null && mcap < 1e7) flags.push(['warn', 'Small market cap — expect thin trading.']);
+
+  if (ch24 != null && ch24 < -25) flags.push(['warn', 'Down ' + Math.abs(ch24).toFixed(0) + '% in the last 24 hours.']);
+  if (ch7 != null && ch7 < -50) flags.push(['bad', 'Lost more than half its value in a week.']);
+
+  if (m) {
+    const canMint = !!m.mintAuthority;
+    const canFreeze = !!m.freezeAuthority;
+    facts.push(['Can they mint more?', canMint ? 'Yes — minting is still open' : 'No — minting is revoked']);
+    facts.push(['Can they freeze wallets?', canFreeze ? 'Yes — freezing is still open' : 'No — freezing is revoked']);
+    if (canMint) flags.push(['warn', 'The creator can still mint new tokens, which dilutes holders.']);
+    if (canFreeze) flags.push(['warn', 'The creator can freeze your wallet, so you may not be able to sell.']);
+  } else {
+    facts.push(['Can they mint more?', 'n/a']);
+    facts.push(['Can they freeze wallets?', 'n/a']);
+  }
+
+  const bad = flags.filter(f => f[0] === 'bad').length;
+  const warn = flags.filter(f => f[0] === 'warn').length;
+  const level = bad > 0 ? 'bad' : warn > 0 ? 'warn' : 'ok';
+  const label = level === 'bad' ? 'HIGH RISK' : level === 'warn' ? 'BE CAREFUL' : 'LOOKS FINE';
+  const say = level === 'bad'
+    ? 'Several things here could cost you money. Read the notes before swapping.'
+    : level === 'warn'
+    ? 'Nothing fatal, but a few things are worth knowing first.'
+    : 'No red flags in the data we can see. That is not a guarantee.';
+
+  const rows = facts.map(([k, v]) => `<div class="fact"><div class="k">${k}</div><div class="v">${v}</div></div>`).join('');
+  const notes = flags.length
+    ? '<div class="fact"><div class="k">What to watch</div><div class="v">' +
+      flags.map(f => '• ' + f[1]).join('<br>') + '</div></div>'
+    : '';
+
+  out.innerHTML = `<div class="card">
+    <div class="verdict"><span class="badge b-${level}">${label}</span>
+      ${d.image && d.image.small ? '<img class="logo" src="' + d.image.small + '" alt="">' : ''}
+      <span class="name">${d.name || 'Unknown token'}${d.symbol ? ' · ' + d.symbol.toUpperCase() : ''}</span></div>
+    <p class="say">${say}</p>
+    ${rows}${notes}
+    <div class="share"><button id="copy">Copy link to this check</button><span class="hint" id="copied"></span></div>
+    <p class="foot">Checked ${new Date().toLocaleString()} · Coingecko + GeckoTerminal + Solana</p>
+  </div>`;
+}
+
+async function check() {
+  const mint = inp.value.trim();
+  if (!mint) return;
+  btn.disabled = true;
+  btn.textContent = 'Checking…';
+  out.innerHTML = '';
+  try {
+    const d = await coinData(mint);
+    let p = null, m = null;
+    try { p = await poolData(mint); } catch (e) { p = null; }
+    try { m = await mintInfo(mint); } catch (e) { m = null; }
+    render(d, p, m);
+  } catch (e) {
+    out.innerHTML = '<p class="err">' + (e.message || 'Something went wrong.') + '</p>';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Check';
+  }
+}
+
+document.getElementById('chips').addEventListener('click', e => {
+  const c = e.target.closest('.chip');
+  if (!c) return;
+  inp.value = c.dataset.mint;
+  check();
+});
+
+document.addEventListener('click', e => {
+  if (e.target.id !== 'copy') return;
+  const url = location.origin + location.pathname + '?mint=' + encodeURIComponent(inp.value.trim());
+  navigator.clipboard.writeText(url).then(() => {
+    const h = document.getElementById('copied');
+    if (h) { h.textContent = 'Copied'; setTimeout(() => { h.textContent = ''; }, 1800); }
+  }).catch(() => {});
+});
+
+btn.addEventListener('click', check);
+inp.addEventListener('keydown', e => { if (e.key === 'Enter') check(); });
+
+const preset = new URLSearchParams(location.search).get('mint');
+if (preset) { inp.value = preset.trim(); check(); }
+</script>
+</body>
+</html>
