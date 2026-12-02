@@ -83,6 +83,12 @@ returns a ranked holder list with percentages in one call.
   inflated at will; that is a hard fact from the chain, not an opinion.
 * **Fallback**: `getTokenLargestAccounts` computes concentration directly from
   Solana when no Coingecko key is present.
+* **Who is actually holding**: one `getMultipleAccounts` call on the top-10
+  addresses tells a real wallet (owned by the System Program) apart from a DEX
+  pool vault (a PDA owned by Raydium, Orca, Meteora, Phoenix or Pump.fun), a
+  staked balance (Stake program) or a locked allocation (Jupiter's lock
+  program). Concentration is then reported twice: the raw top-10 share and the
+  share that is actually free to sell.
 * **Attribution**: the memo prints the RPC endpoint and the method used.
 
 ## Risk rules
@@ -92,9 +98,9 @@ rule without having to re-derive the number.
 
 | Rule | Severity | Trigger |
 | --- | --- | --- |
-| Mint authority live | HIGH (LOW for stablecoins) | `mintAuthority != null` on the mint account |
+| Mint authority live | HIGH (MEDIUM if a program holds it, LOW for stablecoins) | `mintAuthority != null` on the mint account |
 | Freeze authority live | MEDIUM (LOW for stablecoins) | `freezeAuthority != null` |
-| Top-10 concentration | HIGH ≥50%, MEDIUM ≥25% | sum of the 10 largest holders |
+| Top-10 concentration | HIGH ≥80%, MEDIUM ≥50%, LOW ≥25% | top-10 share **minus pools, staked and locked balances** |
 | Thin trading | MEDIUM | 24h volume < 0.5% of market cap |
 | Dilution overhang | MEDIUM | FDV ≥ 3× market cap |
 | Sharp drawdown | MEDIUM | 24h change ≤ −25% |
