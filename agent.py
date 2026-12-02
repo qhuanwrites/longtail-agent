@@ -16,6 +16,65 @@ import report
 
 B58 = re.compile(r"^[1-9A-HJ-NP-Za-km-z]{32,44}$")
 
+PROGRAM_LABELS = {
+    # DEX pools: a vault owned by one of these is liquidity, not a holder
+    "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8": "Raydium pool",
+    "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK": "Raydium CLMM pool",
+    "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C": "Raydium CPMM pool",
+    "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc": "Orca pool",
+    "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo": "Meteora DLMM pool",
+    "Eo7WjKq67rjJQSZxS6z3YkapzY3eMj6Xy8X5EQVn5UaB": "Meteora pool",
+    "PhoeNiXZ8ByJGLkxNfZRnkUfjvmuYqLR89jjFHGqdXY": "Phoenix pool",
+    "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P": "Pump.fun curve",
+    "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA": "Pump.fun pool",
+    # supply that cannot be sold today
+    "Stake11111111111111111111111111111111111111": "staked",
+    "LocpQgucEQHbqNABEYvBvwhwnMiNnamsoPAaHkLqQ": "locked (Jupiter)",
+}
+AMM_PROGRAMS = {k: v for k, v in PROGRAM_LABELS.items() if "pool" in v or "curve" in v}
+SYSTEM_PROGRAM = "11111111111111111111111111111111"
+
+
+def annotate_holders(sol, holders):
+    """Mark holders that are DEX pool vaults.
+
+    Coingecko's top-holders endpoint returns wallet addresses (not token
+    accounts), so one getMultipleAccounts call is enough: a normal wallet is
+    owned by the System Program, a pool vault is a PDA owned by an AMM program.
+    """
+    if not holders:
+        return
+    top = holders[:10]
+    vals, _ = sol.accounts([h.get("address") for h in top], "holder accounts")
+    for h, v in zip(top, vals or []):
+        prog = (v or {}).get("owner")
+        h["owner_program"] = prog
+        if prog == SYSTEM_PROGRAM:
+            h["kind"] = "wallet"
+        elif prog in PROGRAM_LABELS:
+            h["kind"] = PROGRAM_LABELS[prog]
+        elif prog:
+            h["kind"] = "program-held"
+        else:
+            h["kind"] = "unknown"
+        h["is_pool"] = prog in AMM_PROGRAMS
+        if h["is_pool"]:
+            h["pool_name"] = AMM_PROGRAMS[prog]
+
+
+def annotate_mint_authority(sol, prof):
+    """A mint authority owned by a program (a PDA) is not a one-key rug switch."""
+    ma = (prof.get("onchain") or {}).get("mint_authority")
+    if not ma:
+        return
+    vals, _ = sol.accounts([ma], "mint authority account")
+    try:
+        owner = vals[0]["owner"]
+    except Exception:
+        return
+    if owner and owner != SYSTEM_PROGRAM:
+        prof["mint_authority_program"] = owner
+
 
 def resolve(cg, query):
     """Turn a ticker or a Solana mint address into a Coingecko coin id."""
@@ -123,6 +182,8 @@ def collect(cg, sol, coin_id, mint_hint=None):
             holders, rec_hold = sol.largest_accounts(mint)
         prof["holders"] = holders
         prof["holder_call"] = rec_hold
+        annotate_holders(sol, holders)
+        annotate_mint_authority(sol, prof)
     return prof
 
 
@@ -138,10 +199,17 @@ def score(prof):
     # demand. Same for freeze authority, which is how issuers block sanctioned
     # addresses. So for stablecoins these are context, not red flags.
     if oc.get("mint_authority"):
-        flags.append(("LOW" if is_stable else "HIGH", "Mint authority is still live",
-                      f"`{oc['mint_authority']}` can mint new supply at will."
-                      + (" Expected for a stablecoin, but it is a centralisation point." if is_stable else ""),
-                      "mint account"))
+        ma = oc["mint_authority"]
+        prog = prof.get("mint_authority_program")
+        if is_stable:
+            lvl, extra = "LOW", " Expected for a stablecoin, but it is a centralisation point."
+        elif prog:
+            lvl, extra = "MEDIUM", (f" It is held by a program (`{prog}`), not a personal wallet: "
+                                    "still a risk, but not a one-key rug.")
+        else:
+            lvl, extra = "HIGH", ""
+        flags.append((lvl, "Mint authority is still live",
+                      f"`{ma}` can mint new supply at will." + extra, "mint account"))
     if oc.get("freeze_authority"):
         flags.append(("LOW" if is_stable else "MEDIUM", "Freeze authority is still live",
                       f"`{oc['freeze_authority']}` can freeze holder accounts."
@@ -161,12 +229,40 @@ def score(prof):
             share = None
         if share is not None:
             prof["top10_share"] = share
-            if share >= 50:
+            pool_share = 0.0
+            locked_share = 0.0
+            try:
+                pool_share = sum(float(h.get("pct") or 0) for h in holders[:10] if h.get("is_pool"))
+                locked_share = sum(float(h.get("pct") or 0) for h in holders[:10]
+                                   if h.get("kind") in ("staked", "locked (Jupiter)"))
+                annotated = any(h.get("kind") for h in holders[:10])
+                effective = (sum(float(h.get("pct") or 0) for h in holders[:10]
+                                 if h.get("kind") == "wallet")
+                             if annotated else max(share - pool_share, 0.0))
+            except Exception:
+                effective = max(share - pool_share, 0.0)
+            prof["top10_pool_share"] = pool_share
+            prof["top10_locked_share"] = locked_share
+            prof["top10_effective"] = effective
+            parts = []
+            if pool_share:
+                parts.append(f"{pool_share:.1f} pts are DEX pools")
+            if locked_share:
+                parts.append(f"{locked_share:.1f} pts are staked/locked")
+            note = (f" ({', '.join(parts)}, so freely sellable holder share is {effective:.1f}%)"
+                    if parts else "")
+            if effective >= 80:
                 flags.append(("HIGH", "Top 10 accounts hold most of the supply",
-                              f"{share:.1f}% of supply sits in the 10 largest token accounts.", "largest token accounts"))
-            elif share >= 25:
+                              f"{effective:.1f}% of supply sits in the 10 largest non-pool accounts{note}.",
+                              "largest token accounts"))
+            elif effective >= 50:
                 flags.append(("MEDIUM", "Concentrated holder base",
-                              f"{share:.1f}% of supply sits in the 10 largest token accounts.", "largest token accounts"))
+                              f"{effective:.1f}% of supply sits in the 10 largest non-pool accounts{note}.",
+                              "largest token accounts"))
+            elif effective >= 25:
+                flags.append(("LOW", "Notable holder concentration",
+                              f"{effective:.1f}% of supply sits in the 10 largest non-pool accounts{note}.",
+                              "largest token accounts"))
 
     mcap, vol, fdv = prof.get("mcap"), prof.get("volume"), prof.get("fdv")
     if mcap and vol is not None and mcap > 0:
