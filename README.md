@@ -1,5 +1,7 @@
 # Solana Token Due-Diligence Agent
 
+![tests](https://github.com/qhuanwrites/longtail-agent/actions/workflows/tests.yml/badge.svg)
+
 Give it a ticker or a Solana mint address. It writes a one-page memo where **every
 number is linked to the exact API call that produced it** — no invented figures,
 no "trust me" summaries.
@@ -107,6 +109,20 @@ to grow supply, so the same fact is context rather than a red flag.
 The memo has six sections — market snapshot, liquidity and venues, Solana onchain
 facts, holder concentration, risk flags, and a numbered source list with the HTTP
 status and timestamp of every call. See `bonk.md`, `usdc.md`, `sol.md` and `scan.md` in this repo for real runs.
+
+## Tests
+
+The risk rules are the product, so they are covered by unit tests rather than
+eyeballed. Sixteen tests pin down the behaviour that matters: a live mint
+authority is HIGH for a normal token but only LOW for a stablecoin, top-10
+concentration flips at 25% and 50%, thin volume and dilution overhang fire, and
+a missing number renders as `n/a` instead of a guess.
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+CI runs the same command on every push (`.github/workflows/tests.yml`).
 
 ## Layout
 
