@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19 04:53 UTC",
+ "generated_at": "2026-12-20 04:53 UTC",
  "rows": [
   {
    "id": "chainlink",
    "symbol": "LINK",
    "name": "Chainlink",
-   "price": 7.98,
-   "mcap": 6213111342,
-   "chg24": 7.76629,
+   "price": 7.85,
+   "mcap": 6109171158,
+   "chg24": -1.54993,
    "mint": "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L",
    "level": "HIGH",
    "flags": [
@@ -28,9 +28,9 @@
    "id": "coinbase-wrapped-btc",
    "symbol": "CBBTC",
    "name": "Coinbase Wrapped BTC",
-   "price": 46909,
-   "mcap": 5117336238,
-   "chg24": 5.58089,
+   "price": 46445,
+   "mcap": 5069555618,
+   "chg24": -0.86207,
    "mint": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
    "level": "HIGH",
    "flags": [
@@ -47,7 +47,7 @@
     {
      "level": "LOW",
      "title": "Concentrated holder base",
-     "text": "50.6% of supply sits in the 10 largest non-pool accounts (2.2 pts are DEX pools, so freely sellable holder share is 50.6%)."
+     "text": "50.5% of supply sits in the 10 largest non-pool accounts (2.2 pts are DEX pools, so freely sellable holder share is 50.5%)."
     },
     {
      "level": "LOW",
@@ -63,7 +63,7 @@
    "name": "Circle USYC",
    "price": 1.15,
    "mcap": 2522393259,
-   "chg24": 0.0344,
+   "chg24": 0.0,
    "mint": "7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn",
    "level": "HIGH",
    "flags": [
@@ -96,7 +96,7 @@
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
    "price": 1.0,
    "mcap": 2380888062,
-   "chg24": 2.76906,
+   "chg24": 0.0,
    "mint": "GyWgeqpy5GueU2YbkE8xqUeVEokCMMCEeUrfbtMw6phr",
    "level": "HIGH",
    "flags": [
@@ -127,9 +127,9 @@
    "id": "aave",
    "symbol": "AAVE",
    "name": "Aave",
-   "price": 96.39,
-   "mcap": 1488983754,
-   "chg24": 4.76251,
+   "price": 95.25,
+   "mcap": 1471318650,
+   "chg24": -1.16166,
    "mint": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1",
    "level": "HIGH",
    "flags": [
@@ -146,8 +146,8 @@
    "symbol": "USTB",
    "name": "Invesco Short Duration US Government Securities Fund",
    "price": 11.32,
-   "mcap": 751557732,
-   "chg24": -2.36679,
+   "mcap": 759688655,
+   "chg24": 1.08188,
    "mint": "CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2",
    "level": "HIGH",
    "flags": [
@@ -180,7 +180,7 @@
    "name": "Janus Henderson Anemoy AAA CLO Fund",
    "price": 1.061,
    "mcap": 616566937,
-   "chg24": 0.26154,
+   "chg24": 0.0,
    "mint": "AAAJXeGjpKu7W3X4QTSU4pm1Wbj4G2LPcdg7A6xJLLyG",
    "level": "HIGH",
    "flags": [
@@ -206,9 +206,9 @@
    "id": "jito-staked-sol",
    "symbol": "JITOSOL",
    "name": "Jito Staked SOL",
-   "price": 78.48,
-   "mcap": 578367172,
-   "chg24": 4.96488,
+   "price": 78.09,
+   "mcap": 575890595,
+   "chg24": -0.42292,
    "mint": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
    "level": "HIGH",
    "flags": [
@@ -234,9 +234,9 @@
    "id": "binance-staked-sol",
    "symbol": "BNSOL",
    "name": "Binance Staked SOL",
-   "price": 68.25,
-   "mcap": 511288536,
-   "chg24": 7.50904,
+   "price": 67.91,
+   "mcap": 509490849,
+   "chg24": -0.33206,
    "mint": "BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
    "level": "HIGH",
    "flags": [
@@ -253,7 +253,7 @@
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.25% of market cap."
+     "text": "24h volume is 0.13% of market cap."
     },
     {
      "level": "LOW",
@@ -268,8 +268,8 @@
    "symbol": "PSTUSDC",
    "name": "PayFi Strategy Token USDC",
    "price": 1.15,
-   "mcap": 433327447,
-   "chg24": 0.48665,
+   "mcap": 433366634,
+   "chg24": 0.00878,
    "mint": "59obFNBzyTBGowrkif5uK7ojS58vsuWz3ZCvg6tfZAGw",
    "level": "HIGH",
    "flags": [
@@ -295,9 +295,9 @@
    "id": "starknet",
    "symbol": "STRK",
    "name": "Starknet",
-   "price": 0.04583551,
-   "mcap": 370154006,
-   "chg24": 7.5006,
+   "price": 0.04614982,
+   "mcap": 372628019,
+   "chg24": 0.64652,
    "mint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
    "level": "HIGH",
    "flags": [
@@ -309,7 +309,7 @@
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "42.8% of supply sits in the 10 largest non-pool accounts (10.6 pts are DEX pools, so freely sellable holder share is 42.8%)."
+     "text": "44.2% of supply sits in the 10 largest non-pool accounts (10.7 pts are DEX pools, so freely sellable holder share is 44.2%)."
     }
    ],
    "holders": 10
@@ -318,16 +318,16 @@
    "id": "raydium",
    "symbol": "RAY",
    "name": "Raydium",
-   "price": 1.3,
-   "mcap": 351456694,
-   "chg24": 7.26262,
+   "price": 1.29,
+   "mcap": 347173848,
+   "chg24": -1.16278,
    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
    "level": "HIGH",
    "flags": [
     {
      "level": "HIGH",
      "title": "Top 10 accounts hold most of the supply",
-     "text": "82.8% of supply sits in the 10 largest non-pool accounts."
+     "text": "82.9% of supply sits in the 10 largest non-pool accounts."
     }
    ],
    "holders": 10
@@ -337,8 +337,8 @@
    "symbol": "PRIME",
    "name": "Hastra PRIME",
    "price": 1.077,
-   "mcap": 302778543,
-   "chg24": 8.18619,
+   "mcap": 303257492,
+   "chg24": 0.15721,
    "mint": "3b8X44fLF9ooXaUm3hhSgjpmVs6rZZ3pPoGnGahc3Uu7",
    "level": "HIGH",
    "flags": [
@@ -350,7 +350,7 @@
     {
      "level": "HIGH",
      "title": "Top 10 accounts hold most of the supply",
-     "text": "87.1% of supply sits in the 10 largest non-pool accounts (2.3 pts are DEX pools, so freely sellable holder share is 87.1%)."
+     "text": "87.2% of supply sits in the 10 largest non-pool accounts (2.3 pts are DEX pools, so freely sellable holder share is 87.2%)."
     },
     {
      "level": "MEDIUM",
@@ -366,12 +366,40 @@
    "holders": 10
   },
   {
+   "id": "ousg",
+   "symbol": "OUSG",
+   "name": "Ondo Short-Term U.S. Government Bond Fund",
+   "price": 117.67,
+   "mcap": 297712132,
+   "chg24": 0.0,
+   "mint": "i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc",
+   "level": "HIGH",
+   "flags": [
+    {
+     "level": "HIGH",
+     "title": "Mint authority is still live",
+     "text": "`6ViaRWzv7p56RfP1A9Hxy2ctu9kfE3XL43SxWuq3E4cE` can mint new supply at will."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Freeze authority is still live",
+     "text": "`6ViaRWzv7p56RfP1A9Hxy2ctu9kfE3XL43SxWuq3E4cE` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.00% of market cap."
+    }
+   ],
+   "holders": 0
+  },
+  {
    "id": "ignition-fbtc",
    "symbol": "FBTC",
    "name": "Function FBTC",
-   "price": 46909,
-   "mcap": 297875014,
-   "chg24": 5.45082,
+   "price": 46447,
+   "mcap": 294876872,
+   "chg24": -0.96647,
    "mint": "3orqhCKM5admbcHkHQhRAEKbXhUT5VPgsQqz7fBa6QdF",
    "level": "HIGH",
    "flags": [
@@ -393,7 +421,7 @@
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.15% of market cap."
+     "text": "24h volume is 0.07% of market cap."
     },
     {
      "level": "LOW",
@@ -402,34 +430,6 @@
     }
    ],
    "holders": 10
-  },
-  {
-   "id": "ousg",
-   "symbol": "OUSG",
-   "name": "Ondo Short-Term U.S. Government Bond Fund",
-   "price": 117.67,
-   "mcap": 297712132,
-   "chg24": -0.02362,
-   "mint": "i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc",
-   "level": "HIGH",
-   "flags": [
-    {
-     "level": "HIGH",
-     "title": "Mint authority is still live",
-     "text": "`6ViaRWzv7p56RfP1A9Hxy2ctu9kfE3XL43SxWuq3E4cE` can mint new supply at will."
-    },
-    {
-     "level": "MEDIUM",
-     "title": "Freeze authority is still live",
-     "text": "`6ViaRWzv7p56RfP1A9Hxy2ctu9kfE3XL43SxWuq3E4cE` can freeze holder accounts."
-    },
-    {
-     "level": "MEDIUM",
-     "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.00% of market cap."
-    }
-   ],
-   "holders": 0
   },
   {
    "id": "drift-staked-sol",
@@ -468,9 +468,9 @@
    "id": "jupiter-staked-sol",
    "symbol": "JUPSOL",
    "name": "Jupiter Staked SOL",
-   "price": 73.11,
-   "mcap": 289857143,
-   "chg24": 8.57897,
+   "price": 72.71,
+   "mcap": 288421736,
+   "chg24": -0.49112,
    "mint": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
    "level": "HIGH",
    "flags": [
@@ -482,7 +482,7 @@
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.41% of market cap."
+     "text": "24h volume is 0.07% of market cap."
     },
     {
      "level": "LOW",
@@ -496,9 +496,9 @@
    "id": "spx6900",
    "symbol": "SPX",
    "name": "SPX6900",
-   "price": 0.257291,
-   "mcap": 239534377,
-   "chg24": 6.29611,
+   "price": 0.253637,
+   "mcap": 236104224,
+   "chg24": -1.47069,
    "mint": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
    "level": "HIGH",
    "flags": [
@@ -514,9 +514,9 @@
    "id": "grass",
    "symbol": "GRASS",
    "name": "Grass",
-   "price": 0.32608,
-   "mcap": 239317199,
-   "chg24": 9.58299,
+   "price": 0.311793,
+   "mcap": 228792576,
+   "chg24": -4.41046,
    "mint": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
    "level": "HIGH",
    "flags": [
@@ -603,9 +603,9 @@
    "id": "olympus",
    "symbol": "OHM",
    "name": "Olympus",
-   "price": 13.9,
-   "mcap": 206592593,
-   "chg24": 3.33182,
+   "price": 13.61,
+   "mcap": 202292410,
+   "chg24": -2.06663,
    "mint": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
    "level": "HIGH",
    "flags": [
@@ -627,7 +627,7 @@
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.09% of market cap."
+     "text": "24h volume is 0.05% of market cap."
     }
    ],
    "holders": 3
@@ -636,9 +636,9 @@
    "id": "wrapped-bitcoin",
    "symbol": "WBTC",
    "name": "Wrapped Bitcoin",
-   "price": 46997,
-   "mcap": 5521462717,
-   "chg24": 5.39611,
+   "price": 46463,
+   "mcap": 5458892700,
+   "chg24": -1.05367,
    "mint": "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ",
    "level": "MEDIUM",
    "flags": [
@@ -655,7 +655,7 @@
     {
      "level": "LOW",
      "title": "Concentrated holder base",
-     "text": "79.2% of supply sits in the 10 largest non-pool accounts (4.9 pts are DEX pools, so freely sellable holder share is 79.2%)."
+     "text": "79.8% of supply sits in the 10 largest non-pool accounts (4.9 pts are DEX pools, so freely sellable holder share is 79.8%)."
     },
     {
      "level": "LOW",
@@ -669,16 +669,16 @@
    "id": "ethena-usde",
    "symbol": "USDE",
    "name": "Ethena USDe",
-   "price": 0.999543,
-   "mcap": 4735841602,
-   "chg24": -0.27524,
+   "price": 0.999566,
+   "mcap": 4735939868,
+   "chg24": 0.00175,
    "mint": "DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
    "level": "MEDIUM",
    "flags": [
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.49% of market cap."
+     "text": "24h volume is 0.28% of market cap."
     },
     {
      "level": "LOW",
@@ -692,9 +692,9 @@
    "id": "canton-network",
    "symbol": "CC",
    "name": "Canton",
-   "price": 0.078574,
-   "mcap": 3162407905,
-   "chg24": 8.61529,
+   "price": 0.077247,
+   "mcap": 3109110060,
+   "chg24": -1.91214,
    "mint": "9fQdbtgJDvBXAX9QefbsSXBiEzMsv79ve4Lj7cbJeh2M",
    "level": "MEDIUM",
    "flags": [
@@ -711,12 +711,12 @@
     {
      "level": "MEDIUM",
      "title": "Concentrated holder base",
-     "text": "54.4% of supply sits in the 10 largest non-pool accounts (21.0 pts are DEX pools, so freely sellable holder share is 54.4%)."
+     "text": "54.2% of supply sits in the 10 largest non-pool accounts (21.5 pts are DEX pools, so freely sellable holder share is 54.2%)."
     },
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.37% of market cap."
+     "text": "24h volume is 0.14% of market cap."
     }
    ],
    "holders": 10
@@ -726,8 +726,8 @@
    "symbol": "USDY",
    "name": "Ondo US Dollar Yield",
    "price": 1.16,
-   "mcap": 2380445440,
-   "chg24": 0.01038,
+   "mcap": 2381184023,
+   "chg24": 0.00323,
    "mint": "A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
    "level": "MEDIUM",
    "flags": [
@@ -744,12 +744,12 @@
     {
      "level": "MEDIUM",
      "title": "Concentrated holder base",
-     "text": "60.6% of supply sits in the 10 largest non-pool accounts (8.1 pts are DEX pools, so freely sellable holder share is 60.6%)."
+     "text": "60.6% of supply sits in the 10 largest non-pool accounts (8.0 pts are DEX pools, so freely sellable holder share is 60.6%)."
     },
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.13% of market cap."
+     "text": "24h volume is 0.10% of market cap."
     }
    ],
    "holders": 10
@@ -758,9 +758,9 @@
    "id": "ethena",
    "symbol": "ENA",
    "name": "Ethena",
-   "price": 0.121868,
-   "mcap": 1656638664,
-   "chg24": 3.85195,
+   "price": 0.128807,
+   "mcap": 1752152797,
+   "chg24": 5.85308,
    "mint": "72QvBVwpxqmheEPfaCwWSWqEFsUy3rhWt6JhQBMNTwD1",
    "level": "MEDIUM",
    "flags": [
@@ -772,7 +772,7 @@
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "28.0% of supply sits in the 10 largest non-pool accounts."
+     "text": "25.6% of supply sits in the 10 largest non-pool accounts."
     }
    ],
    "holders": 10
@@ -781,9 +781,9 @@
    "id": "pax-gold",
    "symbol": "PAXG",
    "name": "PAX Gold",
-   "price": 3635.32,
-   "mcap": 1585321126,
-   "chg24": -0.43556,
+   "price": 3628.91,
+   "mcap": 1582524461,
+   "chg24": -0.17363,
    "mint": "5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW",
    "level": "MEDIUM",
    "flags": [
@@ -804,16 +804,16 @@
    "id": "open-usd",
    "symbol": "OUSD",
    "name": "Open USD",
-   "price": 0.999754,
-   "mcap": 1528634711,
-   "chg24": 1.26832,
+   "price": 0.999736,
+   "mcap": 1525477671,
+   "chg24": -0.20688,
    "mint": "ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB",
    "level": "MEDIUM",
    "flags": [
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.15% of market cap."
+     "text": "24h volume is 0.02% of market cap."
     },
     {
      "level": "LOW",
@@ -828,7 +828,7 @@
     {
      "level": "LOW",
      "title": "Concentrated holder base",
-     "text": "58.2% of supply sits in the 10 largest non-pool accounts (1.4 pts are DEX pools, so freely sellable holder share is 58.2%)."
+     "text": "58.3% of supply sits in the 10 largest non-pool accounts (1.5 pts are DEX pools, so freely sellable holder share is 58.3%)."
     }
    ],
    "holders": 10
@@ -837,9 +837,9 @@
    "id": "pump-fun",
    "symbol": "PUMP",
    "name": "Pump.fun",
-   "price": 0.00288298,
-   "mcap": 1004225735,
-   "chg24": 12.0541,
+   "price": 0.00287606,
+   "mcap": 1001375599,
+   "chg24": -0.20296,
    "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
    "level": "MEDIUM",
    "flags": [
@@ -856,8 +856,8 @@
    "symbol": "SUSDE",
    "name": "Ethena Staked USDe",
    "price": 1.26,
-   "mcap": 829617475,
-   "chg24": 0.18548,
+   "mcap": 819901799,
+   "chg24": -1.17134,
    "mint": "Eh6XEPhSwoLv5wFApukmnaVSHQ6sAnoD9BmgmwQoN2sN",
    "level": "MEDIUM",
    "flags": [
@@ -874,7 +874,7 @@
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.43% of market cap."
+     "text": "24h volume is 0.07% of market cap."
     },
     {
      "level": "LOW",
@@ -888,9 +888,9 @@
    "id": "gatechain-token",
    "symbol": "GT",
    "name": "Gate",
-   "price": 6.38,
-   "mcap": 746298202,
-   "chg24": 3.08106,
+   "price": 6.36,
+   "mcap": 743533563,
+   "chg24": -0.2993,
    "mint": "GThUuvC3NMqgJbu5PKCa1NnrPFSPwQehRjt656p4JTub",
    "level": "MEDIUM",
    "flags": [
@@ -903,6 +903,11 @@
      "level": "MEDIUM",
      "title": "Freeze authority is still live",
      "text": "`9BkwrPVUk2QyPeGgoRcAmNbc3nZzEx6GouRa5pLv55nd` can freeze holder accounts."
+    },
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.36% of market cap."
     }
    ],
    "holders": 10
@@ -911,9 +916,9 @@
    "id": "jupiter-exchange-solana",
    "symbol": "JUP",
    "name": "Jupiter",
-   "price": 0.205366,
-   "mcap": 681686536,
-   "chg24": 5.79021,
+   "price": 0.199021,
+   "mcap": 660931680,
+   "chg24": -3.17175,
    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
    "level": "MEDIUM",
    "flags": [
@@ -926,12 +931,45 @@
    "holders": 10
   },
   {
+   "id": "syrupusdc",
+   "symbol": "SYRUPUSDC",
+   "name": "syrupUSDC",
+   "price": 1.2,
+   "mcap": 646155439,
+   "chg24": 0.11419,
+   "mint": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.07% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`8NuBdT239xkFJVSytBDokhePuGEXw8r6itvQSN5RfKnN` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`76QpxAGtsrbwP5nmdCVHyQe2AHVML7cqhxF9FpBxLJjp` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    },
+    {
+     "level": "LOW",
+     "title": "Not ranked by market cap",
+     "text": "Coingecko has no market-cap rank for this asset."
+    }
+   ],
+   "holders": 10
+  },
+  {
    "id": "render-token",
    "symbol": "RENDER",
    "name": "Render",
-   "price": 1.088,
-   "mcap": 605345205,
-   "chg24": 4.63938,
+   "price": 1.079,
+   "mcap": 600529076,
+   "chg24": -0.7972,
    "mint": "rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof",
    "level": "MEDIUM",
    "flags": [
@@ -957,9 +995,9 @@
    "id": "jupiter-perpetuals-liquidity-provider-token",
    "symbol": "JLP",
    "name": "Jupiter Perpetuals Liquidity Provider Token",
-   "price": 3.3,
-   "mcap": 602266934,
-   "chg24": 5.30168,
+   "price": 3.29,
+   "mcap": 600128631,
+   "chg24": -0.36247,
    "mint": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
    "level": "MEDIUM",
    "flags": [
@@ -976,7 +1014,7 @@
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.45% of market cap."
+     "text": "24h volume is 0.25% of market cap."
     },
     {
      "level": "LOW",
@@ -990,9 +1028,9 @@
    "id": "pancakeswap-token",
    "symbol": "CAKE",
    "name": "PancakeSwap",
-   "price": 1.45,
-   "mcap": 513460243,
-   "chg24": 10.11625,
+   "price": 1.43,
+   "mcap": 506704978,
+   "chg24": -1.32205,
    "mint": "4qQeZ5LwSz6HuupUu8jCtgXyW1mYQcNbFAW1sWZp89HL",
    "level": "MEDIUM",
    "flags": [
@@ -1009,7 +1047,7 @@
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "31.1% of supply sits in the 10 largest non-pool accounts (4.1 pts are DEX pools, so freely sellable holder share is 31.1%)."
+     "text": "31.1% of supply sits in the 10 largest non-pool accounts (4.2 pts are DEX pools, so freely sellable holder share is 31.1%)."
     }
    ],
    "holders": 10
@@ -1018,9 +1056,9 @@
    "id": "injective-protocol",
    "symbol": "INJ",
    "name": "Injective",
-   "price": 5.07,
-   "mcap": 507461227,
-   "chg24": 6.40975,
+   "price": 5.05,
+   "mcap": 504782612,
+   "chg24": -0.52672,
    "mint": "1NJMqVM4PadjuzYmeB7zV7q7DV8oB3ExaQCd9x6KsLz",
    "level": "MEDIUM",
    "flags": [
@@ -1032,7 +1070,7 @@
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "37.7% of supply sits in the 10 largest non-pool accounts (7.6 pts are DEX pools, so freely sellable holder share is 37.7%)."
+     "text": "37.9% of supply sits in the 10 largest non-pool accounts (7.5 pts are DEX pools, so freely sellable holder share is 37.9%)."
     }
    ],
    "holders": 10
@@ -1042,8 +1080,8 @@
    "symbol": "SUSDAI",
    "name": "Staked USDai",
    "price": 1.13,
-   "mcap": 417059629,
-   "chg24": 0.13632,
+   "mcap": 417316489,
+   "chg24": 0.06132,
    "mint": "sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE",
    "level": "MEDIUM",
    "flags": [
@@ -1065,7 +1103,7 @@
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.08% of market cap."
+     "text": "24h volume is 0.15% of market cap."
     },
     {
      "level": "LOW",
@@ -1079,9 +1117,9 @@
    "id": "usdtb",
    "symbol": "USDTB",
    "name": "USDtb",
-   "price": 0.999185,
-   "mcap": 307529319,
-   "chg24": -4.0891,
+   "price": 0.999314,
+   "mcap": 307569620,
+   "chg24": 0.01283,
    "mint": "8yXrtJ54jZtE84xEBzTESKuegjcAkAuDrdAhRd8i8n3T",
    "level": "MEDIUM",
    "flags": [
@@ -1117,9 +1155,9 @@
    "id": "solv-btc",
    "symbol": "SOLVBTC",
    "name": "Solv Protocol BTC",
-   "price": 46678,
-   "mcap": 272576458,
-   "chg24": 5.41338,
+   "price": 46229,
+   "mcap": 269947753,
+   "chg24": -0.89783,
    "mint": "SoLvHDFVstC74Jr9eNLTDoG4goSUsn1RENmjNtFKZvW",
    "level": "MEDIUM",
    "flags": [
@@ -1155,16 +1193,16 @@
    "id": "apxusd",
    "symbol": "APXUSD",
    "name": "apxUSD",
-   "price": 0.941887,
-   "mcap": 262552067,
-   "chg24": 0.83969,
+   "price": 0.939528,
+   "mcap": 261934927,
+   "chg24": -0.23543,
    "mint": "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe",
    "level": "MEDIUM",
    "flags": [
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.27% of market cap."
+     "text": "24h volume is 0.15% of market cap."
     },
     {
      "level": "LOW",
@@ -1180,12 +1218,40 @@
    "holders": 10
   },
   {
+   "id": "onyc",
+   "symbol": "ONYC",
+   "name": "OnRe Tokenized Reinsurance",
+   "price": 1.17,
+   "mcap": 254283769,
+   "chg24": -0.63087,
+   "mint": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+   "level": "MEDIUM",
+   "flags": [
+    {
+     "level": "MEDIUM",
+     "title": "Thin trading relative to market cap",
+     "text": "24h volume is 0.26% of market cap."
+    },
+    {
+     "level": "LOW",
+     "title": "Mint authority is still live",
+     "text": "`AbpE5YLpdpxj2jRczG9P341Jicf67NvZsaZYrATbMnNX` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
+    },
+    {
+     "level": "LOW",
+     "title": "Freeze authority is still live",
+     "text": "`45YnzauhsBM8CpUz96Djf8UG5vqq2Dua62wuW9H3jaJ5` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
+    }
+   ],
+   "holders": 10
+  },
+  {
    "id": "virtual-protocol",
    "symbol": "VIRTUAL",
    "name": "Virtuals Protocol",
-   "price": 0.330907,
-   "mcap": 217864274,
-   "chg24": 22.54424,
+   "price": 0.318213,
+   "mcap": 209505009,
+   "chg24": -3.80285,
    "mint": "3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y",
    "level": "MEDIUM",
    "flags": [
@@ -1202,7 +1268,7 @@
     {
      "level": "MEDIUM",
      "title": "Concentrated holder base",
-     "text": "74.7% of supply sits in the 10 largest non-pool accounts."
+     "text": "74.5% of supply sits in the 10 largest non-pool accounts."
     }
    ],
    "holders": 10
@@ -1211,16 +1277,16 @@
    "id": "usx",
    "symbol": "USX",
    "name": "USX",
-   "price": 0.999038,
-   "mcap": 185076544,
-   "chg24": -0.01758,
+   "price": 0.999102,
+   "mcap": 185089628,
+   "chg24": 0.00657,
    "mint": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
    "level": "MEDIUM",
    "flags": [
     {
      "level": "MEDIUM",
      "title": "Thin trading relative to market cap",
-     "text": "24h volume is 0.01% of market cap."
+     "text": "24h volume is 0.02% of market cap."
     },
     {
      "level": "LOW",
@@ -1244,9 +1310,9 @@
    "id": "world-liberty-financial",
    "symbol": "WLFI",
    "name": "World Liberty Financial",
-   "price": 0.00677175,
-   "mcap": 180623636,
-   "chg24": 3.42829,
+   "price": 0.00676375,
+   "mcap": 180572349,
+   "chg24": 0.09572,
    "mint": "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
    "level": "MEDIUM",
    "flags": [
@@ -1268,7 +1334,7 @@
     {
      "level": "LOW",
      "title": "Concentrated holder base",
-     "text": "79.1% of supply sits in the 10 largest non-pool accounts (5.2 pts are DEX pools, so freely sellable holder share is 79.1%)."
+     "text": "78.7% of supply sits in the 10 largest non-pool accounts (5.2 pts are DEX pools, so freely sellable holder share is 78.7%)."
     }
    ],
    "holders": 10
@@ -1277,9 +1343,9 @@
    "id": "tether",
    "symbol": "USDT",
    "name": "Tether",
-   "price": 0.999221,
-   "mcap": 170047163199,
-   "chg24": -0.8634,
+   "price": 0.999387,
+   "mcap": 170068686928,
+   "chg24": 0.0125,
    "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
    "level": "LOW",
    "flags": [
@@ -1296,7 +1362,7 @@
     {
      "level": "LOW",
      "title": "Concentrated holder base",
-     "text": "62.2% of supply sits in the 10 largest non-pool accounts."
+     "text": "61.4% of supply sits in the 10 largest non-pool accounts."
     }
    ],
    "holders": 10
@@ -1305,9 +1371,9 @@
    "id": "usd-coin",
    "symbol": "USDC",
    "name": "USDC",
-   "price": 0.99962,
-   "mcap": 69305336863,
-   "chg24": 0.09843,
+   "price": 0.999675,
+   "mcap": 69307119477,
+   "chg24": 0.00211,
    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
    "level": "LOW",
    "flags": [
@@ -1324,7 +1390,7 @@
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "34.5% of supply sits in the 10 largest non-pool accounts."
+     "text": "35.1% of supply sits in the 10 largest non-pool accounts."
     }
    ],
    "holders": 10
@@ -1333,9 +1399,9 @@
    "id": "usds",
    "symbol": "USDS",
    "name": "USDS",
-   "price": 0.999887,
-   "mcap": 7466167650,
-   "chg24": 0.50507,
+   "price": 1.0,
+   "mcap": 7492255855,
+   "chg24": 0.35884,
    "mint": "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
    "level": "LOW",
    "flags": [
@@ -1352,7 +1418,7 @@
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "46.9% of supply sits in the 10 largest non-pool accounts (9.2 pts are DEX pools, so freely sellable holder share is 46.9%)."
+     "text": "47.0% of supply sits in the 10 largest non-pool accounts (9.2 pts are DEX pools, so freely sellable holder share is 47.0%)."
     }
    ],
    "holders": 10
@@ -1361,9 +1427,9 @@
    "id": "global-dollar",
    "symbol": "USDG",
    "name": "Global Dollar",
-   "price": 0.999899,
-   "mcap": 2584462184,
-   "chg24": -0.11367,
+   "price": 1.0,
+   "mcap": 2584892975,
+   "chg24": 0.01206,
    "mint": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
    "level": "LOW",
    "flags": [
@@ -1380,7 +1446,7 @@
     {
      "level": "LOW",
      "title": "Concentrated holder base",
-     "text": "60.5% of supply sits in the 10 largest non-pool accounts (2.4 pts are DEX pools, so freely sellable holder share is 60.5%)."
+     "text": "61.7% of supply sits in the 10 largest non-pool accounts (2.4 pts are DEX pools, so freely sellable holder share is 61.7%)."
     }
    ],
    "holders": 10
@@ -1389,9 +1455,9 @@
    "id": "paypal-usd",
    "symbol": "PYUSD",
    "name": "PayPal USD",
-   "price": 0.999864,
-   "mcap": 2517653125,
-   "chg24": -1.27385,
+   "price": 1.0,
+   "mcap": 2518217429,
+   "chg24": 0.03019,
    "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
    "level": "LOW",
    "flags": [
@@ -1408,7 +1474,7 @@
     {
      "level": "LOW",
      "title": "Top 10 accounts hold most of the supply",
-     "text": "84.0% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
+     "text": "82.5% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
     }
    ],
    "holders": 10
@@ -1417,9 +1483,9 @@
    "id": "usd1-wlfi",
    "symbol": "USD1",
    "name": "USD1",
-   "price": 0.99898,
-   "mcap": 1982820040,
-   "chg24": -0.68923,
+   "price": 0.99859,
+   "mcap": 1982086656,
+   "chg24": -0.03759,
    "mint": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
    "level": "LOW",
    "flags": [
@@ -1436,7 +1502,7 @@
     {
      "level": "LOW",
      "title": "Top 10 accounts hold most of the supply",
-     "text": "96.2% of supply sits in the 10 largest non-pool accounts (1.8 pts are DEX pools, so freely sellable holder share is 96.2%). Expected for a stablecoin: issuer and treasury wallets hold the float."
+     "text": "96.1% of supply sits in the 10 largest non-pool accounts (1.8 pts are DEX pools, so freely sellable holder share is 96.1%). Expected for a stablecoin: issuer and treasury wallets hold the float."
     }
    ],
    "holders": 10
@@ -1445,9 +1511,9 @@
    "id": "usdgo",
    "symbol": "USDGO",
    "name": "USDGO",
-   "price": 0.999951,
-   "mcap": 1214870555,
-   "chg24": 0.14419,
+   "price": 0.999874,
+   "mcap": 1214745498,
+   "chg24": -0.01066,
    "mint": "72puLt71H93Z9CzHuBRTwFpL4TG3WZUhnoCC7p8gxigu",
    "level": "LOW",
    "flags": [
@@ -1464,7 +1530,7 @@
     {
      "level": "LOW",
      "title": "Top 10 accounts hold most of the supply",
-     "text": "92.8% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
+     "text": "92.3% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
     }
    ],
    "holders": 10
@@ -1473,16 +1539,16 @@
    "id": "wrapped-solana",
    "symbol": "WSOL",
    "name": "Wrapped SOL",
-   "price": 59.61,
-   "mcap": 834802318,
-   "chg24": 7.09691,
+   "price": 59.36,
+   "mcap": 839637465,
+   "chg24": 0.62363,
    "mint": "So11111111111111111111111111111111111111112",
    "level": "LOW",
    "flags": [
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "43.7% of supply sits in the 10 largest non-pool accounts (1.3 pts are DEX pools, so freely sellable holder share is 43.7%)."
+     "text": "43.2% of supply sits in the 10 largest non-pool accounts (1.4 pts are DEX pools, so freely sellable holder share is 43.2%)."
     },
     {
      "level": "LOW",
@@ -1496,9 +1562,9 @@
    "id": "societe-generale-forge-eurcv",
    "symbol": "EURCV",
    "name": "EUR CoinVertible",
-   "price": 1.067,
-   "mcap": 712597418,
-   "chg24": -0.85836,
+   "price": 1.066,
+   "mcap": 712386114,
+   "chg24": -0.02214,
    "mint": "DghpMkatCiUsofbTmid3M3kAbDTPqDwKiYHnudXeGG52",
    "level": "LOW",
    "flags": [
@@ -1524,9 +1590,9 @@
    "id": "sofiusd",
    "symbol": "SOFID",
    "name": "SoFiUSD",
-   "price": 0.999737,
-   "mcap": 711791348,
-   "chg24": 0.47942,
+   "price": 0.999324,
+   "mcap": 711501758,
+   "chg24": -0.03364,
    "mint": "APhcqtzE73es3KAGiVksZFMLGwJDiAey5qZKUrQHEHfS",
    "level": "LOW",
    "flags": [
@@ -1543,35 +1609,7 @@
     {
      "level": "LOW",
      "title": "Top 10 accounts hold most of the supply",
-     "text": "99.5% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
-    }
-   ],
-   "holders": 10
-  },
-  {
-   "id": "syrupusdc",
-   "symbol": "SYRUPUSDC",
-   "name": "syrupUSDC",
-   "price": 1.2,
-   "mcap": 645284772,
-   "chg24": 4.33197,
-   "mint": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
-   "level": "LOW",
-   "flags": [
-    {
-     "level": "LOW",
-     "title": "Mint authority is still live",
-     "text": "`8NuBdT239xkFJVSytBDokhePuGEXw8r6itvQSN5RfKnN` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
-    },
-    {
-     "level": "LOW",
-     "title": "Freeze authority is still live",
-     "text": "`76QpxAGtsrbwP5nmdCVHyQe2AHVML7cqhxF9FpBxLJjp` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
-    },
-    {
-     "level": "LOW",
-     "title": "Not ranked by market cap",
-     "text": "Coingecko has no market-cap rank for this asset."
+     "text": "99.3% of supply sits in the 10 largest non-pool accounts. Expected for a stablecoin: issuer and treasury wallets hold the float."
     }
    ],
    "holders": 10
@@ -1580,9 +1618,9 @@
    "id": "euro-coin",
    "symbol": "EURC",
    "name": "EURC",
-   "price": 1.067,
-   "mcap": 509793926,
-   "chg24": 0.01581,
+   "price": 1.066,
+   "mcap": 510538911,
+   "chg24": 0.14381,
    "mint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
    "level": "LOW",
    "flags": [
@@ -1599,7 +1637,7 @@
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "47.8% of supply sits in the 10 largest non-pool accounts."
+     "text": "47.6% of supply sits in the 10 largest non-pool accounts."
     }
    ],
    "holders": 10
@@ -1608,9 +1646,9 @@
    "id": "pyth-network",
    "symbol": "PYTH",
    "name": "Pyth Network",
-   "price": 0.04260344,
-   "mcap": 335500274,
-   "chg24": 4.348,
+   "price": 0.04419085,
+   "mcap": 347953206,
+   "chg24": 3.58081,
    "mint": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
    "level": "LOW",
    "flags": [
@@ -1623,42 +1661,19 @@
    "holders": 10
   },
   {
-   "id": "onyc",
-   "symbol": "ONYC",
-   "name": "OnRe Tokenized Reinsurance",
-   "price": 1.17,
-   "mcap": 255947653,
-   "chg24": 0.18159,
-   "mint": "5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
-   "level": "LOW",
-   "flags": [
-    {
-     "level": "LOW",
-     "title": "Mint authority is still live",
-     "text": "`AbpE5YLpdpxj2jRczG9P341Jicf67NvZsaZYrATbMnNX` can mint new supply at will. Expected for a stablecoin, but it is a centralisation point."
-    },
-    {
-     "level": "LOW",
-     "title": "Freeze authority is still live",
-     "text": "`45YnzauhsBM8CpUz96Djf8UG5vqq2Dua62wuW9H3jaJ5` can freeze holder accounts. Normal for a regulated issuer; it can still freeze your balance."
-    }
-   ],
-   "holders": 10
-  },
-  {
    "id": "pudgy-penguins",
    "symbol": "PENGU",
    "name": "Pudgy Penguins",
-   "price": 0.00343285,
-   "mcap": 215790390,
-   "chg24": 5.32588,
+   "price": 0.00337062,
+   "mcap": 211884250,
+   "chg24": -1.79232,
    "mint": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
    "level": "LOW",
    "flags": [
     {
      "level": "LOW",
      "title": "Notable holder concentration",
-     "text": "43.7% of supply sits in the 10 largest non-pool accounts."
+     "text": "43.8% of supply sits in the 10 largest non-pool accounts."
     }
    ],
    "holders": 10
@@ -1667,9 +1682,9 @@
    "id": "official-trump",
    "symbol": "TRUMP",
    "name": "Official Trump",
-   "price": 0.787337,
-   "mcap": 281725127,
-   "chg24": 4.34,
+   "price": 0.757214,
+   "mcap": 278994112,
+   "chg24": -1.16964,
    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
    "level": "NONE",
    "flags": [],
